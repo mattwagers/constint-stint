@@ -1,0 +1,105 @@
+label,slot,construction,pivot,expected,verb_num,attractor_num,status,lean,sentence
+exp-fill-mirror_cleft_ORC1-gram,33,mirror cleft ORC1,one name,gram,pl,sg,new: mirror ORC1 (one-name pivot),yes,It's Gwen who the clerks at the courthouse thank for the paperwork.
+exp-fill-mirror_cleft_ORC1-gram,34,mirror cleft ORC1,one name,gram,pl,sg,new: mirror ORC1 (one-name pivot),yes,It's Clara who the truckers at the diner tip at the end of the night.
+exp-fill-mirror_cleft_ORC1-gram,35,mirror cleft ORC1,one name,gram,pl,sg,new: mirror ORC1 (one-name pivot),yes,It's Jasper who the beekeepers in the valley visit every spring.
+exp-fill-subject_attached_ORC-gram,36,subject-attached ORC,,gram,sg,,kept: identical,yes,The lecturer who the intelligent student was listening to in the old classroom challenged the school administration.
+exp-fill-subject_attached_ORC-gram,37,subject-attached ORC,,gram,sg,,kept: identical,yes,The contractor who the frustrated homeowner was complaining about in the garage fixed the broken doorway.
+exp-fill-mirror_cleft_ORC1-gram,38,mirror cleft ORC1,one name,gram,pl,pl,new: mirror ORC1 (one-name pivot),yes,It's Naomi who the cyclists from the local clubs race against on Sundays.
+exp-fill-mirror_cleft_ORC1-gram,39,mirror cleft ORC1,one name,gram,pl,pl,"edited: ""hotel kitchens"" -> ""kitchens"" (MWW review 2026-12-10)",no,It's Boris who the cooks in the kitchens train on the new ovens.
+exp-fill-mirror_cleft_SRC-gram,40,mirror cleft SRC,two names,gram,pl,,new: mirror SRC (two-name pivot),yes,It's Alice and Victor who argue with the ambassador in the conference room.
+exp-fill-subject_attached_ORC-ungram,41,subject-attached ORC,,ungram,sg,,kept: identical,yes,The chef who the lazy waiters was tired of during the long shift annoyed the manager.
+exp-fill-subject_attached_ORC-ungram,42,subject-attached ORC,,ungram,sg,,kept: identical,yes,The deputy who the faulty fireworks was alerting in the park frightened the parents.
+exp-fill-mirror_cleft_ORC1-ungram,43,mirror cleft ORC1,one name,ungram,sg,sg,new: mirror ORC1 (one-name pivot),yes,It's Mateo who the fishermen on the dock greets every dawn.
+exp-fill-mirror_cleft_ORC1-ungram,44,mirror cleft ORC1,one name,ungram,sg,sg,new: mirror ORC1 (one-name pivot),yes,It's Freya who the carpenters in the shop pays every week.
+exp-fill-mirror_cleft_ORC1-ungram,45,mirror cleft ORC1,one name,ungram,sg,pl,new: mirror ORC1 (one-name pivot),yes,It's Damon who the cashiers at the supermarkets recognizes from the ads.
+exp-fill-mirror_cleft_ORC1-ungram,46,mirror cleft ORC1,one name,ungram,sg,sg,new: mirror ORC1 (one-name pivot),yes,It's Petra who the hunters in the forest guides through the snow.
+exp-fill-mirror_cleft_ORC1-ungram,47,mirror cleft ORC1,one name,ungram,sg,pl,new: mirror ORC1 (one-name pivot),yes,It's Silas who the sailors on the ferries hails in bad weather.
+exp-fill-mirror_cleft_ORC1-ungram,48,mirror cleft ORC1,one name,ungram,sg,sg,new: mirror ORC1 (one-name pivot),yes,It's Ingrid who the florists at the market buys tulips from.
+exp-fill-object_attached_SRC-gram,49,object-attached SRC,,gram,sg,,kept: identical,yes,The air traffic controller fixed the delayed flight schedule which was disorganized after the meeting.
+exp-fill-mirror_cleft_ORC1-gram,50,mirror cleft ORC1,one name,gram,pl,pl,new: mirror ORC1 (one-name pivot),no,It's Greta who the singers in the choirs hug after each rehearsal.
+exp-fill-mirror_cleft_ORC1-gram,51,mirror cleft ORC1,one name,gram,pl,sg,new: mirror ORC1 (one-name pivot),yes,It's Oscar who the surfers at the beach spot from the pier.
+exp-fill-object_attached_SRC-gram,52,object-attached SRC,,gram,sg,,kept: identical,yes,The dietician advised the unhealthy cook who was recovering after the surgery.
+exp-fill-mirror_cleft_ORC1-ungram,53,mirror cleft ORC1,one name,ungram,sg,sg,new: mirror ORC1 (one-name pivot),yes,It's Milo who the hikers on the windy trail asks for water.
+exp-fill-object_attached_SRC-ungram,54,object-attached SRC,,ungram,pl,,kept: identical,yes,The judge promoted the junior attorney who were praised repeatedly by the government official.
+exp-fill-mirror_cleft_ORC1-ungram,55,mirror cleft ORC1,one name,ungram,sg,pl,new: mirror ORC1 (one-name pivot),yes,It's Nolan who the referees in the leagues looks to for advice.
+exp-fill-object_attached_SRC-ungram,58,object-attached SRC,,ungram,sg,,kept: identical,yes,The architect redesigned the convoluted blueprints which was damaged during the earthquake.
+exp-fill-object_attached_SRC-ungram,59,object-attached SRC,,ungram,sg,,kept: identical,yes,The tour guide warned the inexperienced families who was unprepared for the coming storm.
+exp-fill-mirror_cleft_ORC1-ungram,60,mirror cleft ORC1,one name,ungram,sg,pl,new: mirror ORC1 (one-name pivot),yes,It's Ruth who the composers in the orchestras writes to every spring.
+exp-fill-object_attached_SRC-gram,61,object-attached SRC,,gram,pl,,kept: identical,yes,The electrician organized the inefficient lightbulbs which were shipped to different shelters after the flood.
+exp-fill-mirror_cleft_ORC1-gram,62,mirror cleft ORC1,one name,gram,pl,pl,new: mirror ORC1 (one-name pivot),yes,It's Felix who the divers near the coastal ruins follow every morning.
+exp-fill-mirror_cleft_ORC1-gram,63,mirror cleft ORC1,one name,gram,pl,pl,new: mirror ORC1 (one-name pivot),yes,It's Lydia who the jurors in the trials believe without question.
+exp-fill-mirror_cleft_ORC2-gram,64,mirror cleft ORC2,two names,gram,sg,sg,new: mirror ORC2 (two-name pivot),yes,It's Bianca and Cyrus who the chef at the bistro invites to tastings.
+exp-fill-mirror_cleft_SRC-ungram,65,mirror cleft SRC,two names,ungram,sg,,new: mirror SRC (two-name pivot),yes,It's Priya and Bruno who picks up the prescriptions from the pharmacy.
+exp-fill-complement_clause-ungram,66,complement clause,,ungram,pl,,kept: identical,yes,The report showed that the injured firefighter were tired during the summer months.
+exp-fill-mirror_cleft_ORC1-ungram,67,mirror cleft ORC1,one name,ungram,sg,pl,new: mirror ORC1 (one-name pivot),no,It's Theo who the substitutes at the middle schools phones after class.
+exp-fill-mirror_cleft_SRC-ungram,68,mirror cleft SRC,two names,ungram,sg,,new: mirror SRC (two-name pivot),yes,It's Arlo and Rita who runs the drills at the stadium on Sunday mornings.
+exp-fill-mirror_cleft_ORC1-ungram,69,mirror cleft ORC1,one name,ungram,sg,pl,new: mirror ORC1 (one-name pivot),no,It's Leah who the auditors from the agencies interviews in the spring.
+exp-fill-mirror_cleft_ORC2-ungram,70,mirror cleft ORC2,two names,ungram,pl,pl,new: mirror ORC2 (two-name pivot),yes,It's Gideon and Sylvia who the principal of the high schools call every morning.
+exp-fill-mirror_cleft_ORC2-ungram,71,mirror cleft ORC2,two names,ungram,pl,sg,new: mirror ORC2 (two-name pivot),yes,It's Rhea and Vernon who the curator at the gallery invite to openings.
+exp-fill-mirror_cleft_SRC-ungram,72,mirror cleft SRC,two names,ungram,sg,,new: mirror SRC (two-name pivot),yes,It's Sofia and Wade who attends the town meetings with the councilman.
+exp-fill-mirror_cleft_ORC1-ungram,73,mirror cleft ORC1,one name,ungram,sg,sg,new: mirror ORC1 (one-name pivot),yes,It's Ivan who the poets in the workshop invites to readings.
+exp-fill-mirror_cleft_ORC1-ungram,75,mirror cleft ORC1,one name,ungram,sg,sg,new: mirror ORC1 (one-name pivot),no,It's Mona who the journalists on the night desk emails about deadlines.
+exp-fill-mirror_cleft_ORC1-ungram,77,mirror cleft ORC1,one name,ungram,sg,sg,new: mirror ORC1 (one-name pivot),yes,It's Raj who the plumbers in the union calls about the contracts.
+exp-fill-mirror_cleft_SRC-ungram,78,mirror cleft SRC,two names,ungram,sg,,new: mirror SRC (two-name pivot),yes,It's Sam and Zoe who deposits the checks at the bank on Fridays.
+exp-fill-mirror_cleft_ORC1-ungram,79,mirror cleft ORC1,one name,ungram,sg,pl,new: mirror ORC1 (one-name pivot),no,It's Nina who the mechanics on the cargo flights texts before takeoff.
+exp-fill-complement_clause-ungram,80,complement clause,,ungram,pl,,kept: identical,yes,The prisoner observed that the comedy show were only entertaining during times of distress.
+exp-fill-complement_clause-ungram,82,complement clause,,ungram,pl,,kept: identical,yes,The scientist noted that the controversial theory were discussed during the radio program.
+exp-fill-mirror_cleft_ORC2-ungram,83,mirror cleft ORC2,two names,ungram,pl,pl,new: mirror ORC2 (two-name pivot),yes,It's Warren and Dora who the vet for the riding stables credit for the donations.
+exp-fill-mirror_cleft_ORC2-ungram,84,mirror cleft ORC2,two names,ungram,pl,sg,new: mirror ORC2 (two-name pivot),yes,It's Lionel and Janet who the umpire at the tennis club warn about the rules.
+exp-fill-mirror_cleft_ORC1-ungram,85,mirror cleft ORC1,one name,ungram,sg,pl,new: mirror ORC1 (one-name pivot),yes,It's Caleb who the drummers in the parades waves to from the float.
+exp-fill-mirror_cleft_ORC1-gram,88,mirror cleft ORC1,one name,gram,pl,sg,new: mirror ORC1 (one-name pivot),yes,It's Nora who the partygoers on the rooftop blame for the ruckus.
+exp-fill-mirror_cleft_ORC1-gram,90,mirror cleft ORC1,one name,gram,pl,pl,new: mirror ORC1 (one-name pivot),yes,It's Hugo who the swimmers on the relay teams applaud loudly.
+exp-fill-mirror_cleft_ORC1-gram,92,mirror cleft ORC1,one name,gram,pl,sg,new: mirror ORC1 (one-name pivot),yes,It's Iris who the actors in the touring company call before every performance.
+exp-fill-mirror_cleft_SRC-gram,93,mirror cleft SRC,two names,gram,pl,,new: mirror SRC (two-name pivot),yes,It's Paula and Isaac who train the new hires at the startup.
+exp-fill-mirror_cleft_ORC1-gram,94,mirror cleft ORC1,one name,gram,pl,pl,new: mirror ORC1 (one-name pivot),no,It's Leo who the bartenders at the hotels warn about the regulars.
+exp-fill-mirror_cleft_ORC1-gram,96,mirror cleft ORC1,one name,gram,pl,sg,new: mirror ORC1 (one-name pivot),yes,It's Tessa who the tourists at the harbor photograph every summer.
+exp-fill-mirror_cleft_SRC-gram,97,mirror cleft SRC,two names,gram,pl,,new: mirror SRC (two-name pivot),yes,It's Irene and Marcus who throw the parties at the lake house.
+exp-fill-mirror_cleft_ORC2-gram,98,mirror cleft ORC2,two names,gram,sg,sg,new: mirror ORC2 (two-name pivot),yes,It's Edgar and Delia who the mechanic at the garage warns about the brakes.
+exp-fill-mirror_cleft_ORC2-gram,99,mirror cleft ORC2,two names,gram,sg,pl,new: mirror ORC2 (two-name pivot),yes,It's Keira and Percy who the guide on the river tours asks for directions.
+exp-fill-mirror_cleft_ORC1-gram,100,mirror cleft ORC1,one name,gram,pl,pl,new: mirror ORC1 (one-name pivot),yes,It's Omar who the medics from the fire stations train with on weekends.
+exp-fill-mirror_cleft_ORC2-gram,101,mirror cleft ORC2,two names,gram,sg,sg,new: mirror ORC2 (two-name pivot),yes,It's Harvey and Olga who the baker on the corner saves a loaf for.
+exp-fill-mirror_cleft_ORC1-gram,103,mirror cleft ORC1,one name,gram,pl,sg,new: mirror ORC1 (one-name pivot),no,It's Vera who the groundskeepers on the estate ask for advice.
+exp-fill-complement_clause-gram,104,complement clause,,gram,pl,,kept: identical,yes,The placard said that the marble sculptures were funded quite generously.
+exp-fill-mirror_cleft_SRC-gram,105,mirror cleft SRC,two names,gram,pl,,new: mirror SRC (two-name pivot),yes,It's Lena and Rafael who organize the charity concerts every winter.
+exp-fill-complement_clause-gram,106,complement clause,,gram,pl,,kept: identical,yes,The survey suggested that the evening broadcasts were trusted the most.
+exp-fill-complement_clause-gram,107,complement clause,,gram,pl,,kept: identical,yes,The text message said that the off-road vehicles were very trustworthy on the range.
+exp-fill-mirror_cleft_ORCd-gram,D01,mirror cleft ORCd,description,gram,pl,sg,new: mirror ORCd (description pivot),no,It's the locksmith who the renters in the duplex summon at midnight.
+exp-fill-mirror_cleft_ORCd-gram,D02,mirror cleft ORCd,description,gram,pl,sg,new: mirror ORCd (description pivot),yes,It's the scorekeeper who the players on the bench bicker with constantly.
+exp-fill-mirror_cleft_ORCd-gram,D03,mirror cleft ORCd,description,gram,pl,sg,new: mirror ORCd (description pivot),yes,It's the sommelier who the guests at the vineyard seek out.
+exp-fill-mirror_cleft_ORCd-gram,D04,mirror cleft ORCd,description,gram,pl,sg,new: mirror ORCd (description pivot),no,It's the oceanographer who the campers at the aquarium gather around.
+exp-fill-mirror_cleft_ORCd-gram,D05,mirror cleft ORCd,description,gram,pl,sg,new: mirror ORCd (description pivot),yes,It's the deckhand who the passengers on the ferry befriend.
+exp-fill-mirror_cleft_ORCd-gram,D06,mirror cleft ORCd,description,gram,pl,sg,new: mirror ORCd (description pivot),yes,It's the surgeon who the residents on the ward observe closely.
+exp-fill-mirror_cleft_ORCd-gram,D07,mirror cleft ORCd,description,gram,pl,sg,new: mirror ORCd (description pivot),yes,It's the mail carrier who the joggers on the cul-de-sac recognize.
+exp-fill-mirror_cleft_ORCd-gram,D08,mirror cleft ORCd,description,gram,pl,sg,new: mirror ORCd (description pivot),yes,It's the veterinarian who the breeders at the kennel dote on.
+exp-fill-mirror_cleft_ORCd-gram,D09,mirror cleft ORCd,description,gram,pl,pl,new: mirror ORCd (description pivot),yes,It's the roofer who the realtors at the open houses vouch for.
+exp-fill-mirror_cleft_ORCd-gram,D10,mirror cleft ORCd,description,gram,pl,pl,new: mirror ORCd (description pivot),yes,It's the caddie who the golfers at the tournaments insist on.
+exp-fill-mirror_cleft_ORCd-gram,D11,mirror cleft ORCd,description,gram,pl,pl,new: mirror ORCd (description pivot),no,It's the interpreter who the pilgrims at the shrines bring along.
+exp-fill-mirror_cleft_ORCd-gram,D12,mirror cleft ORCd,description,gram,pl,pl,new: mirror ORCd (description pivot),yes,It's the dog walker who the owners of the condos adore.
+exp-fill-mirror_cleft_ORCd-gram,D13,mirror cleft ORCd,description,gram,pl,pl,new: mirror ORCd (description pivot),yes,It's the usher who the concertgoers at the arenas grumble to.
+exp-fill-mirror_cleft_ORCd-gram,D14,mirror cleft ORCd,description,gram,pl,pl,new: mirror ORCd (description pivot),yes,It's the bailiff who the stenographers in the courtrooms confide in.
+exp-fill-mirror_cleft_ORCd-gram,D15,mirror cleft ORCd,description,gram,pl,pl,new: mirror ORCd (description pivot),no,It's the lighthouse keeper who the kayakers in the coves look out for.
+exp-fill-mirror_cleft_ORCd-gram,D16,mirror cleft ORCd,description,gram,pl,pl,new: mirror ORCd (description pivot),yes,It's the harbormaster who the boaters in the marinas count on.
+exp-fill-mirror_cleft_ORCd-ungram,D17,mirror cleft ORCd,description,ungram,sg,sg,new: mirror ORCd (description pivot),no,It's the optician who the seniors at the mall drops in on.
+exp-fill-mirror_cleft_ORCd-ungram,D18,mirror cleft ORCd,description,ungram,sg,sg,new: mirror ORCd (description pivot),yes,It's the chauffeur who the newlyweds at the resort waits for.
+exp-fill-mirror_cleft_ORCd-ungram,D19,mirror cleft ORCd,description,ungram,sg,sg,new: mirror ORCd (description pivot),no,It's the magician who the spectators at the fair applauds the loudest.
+exp-fill-mirror_cleft_ORCd-ungram,D20,mirror cleft ORCd,description,ungram,sg,sg,new: mirror ORCd (description pivot),yes,It's the snowboarder who the skiers on the slope envies on powder days.
+exp-fill-mirror_cleft_ORCd-ungram,D21,mirror cleft ORCd,description,ungram,sg,sg,new: mirror ORCd (description pivot),yes,It's the paramedic who the dispatchers at the station notifies first.
+exp-fill-mirror_cleft_ORCd-ungram,D22,mirror cleft ORCd,description,ungram,sg,sg,new: mirror ORCd (description pivot),yes,It's the ventriloquist who the hecklers at the lounge ridicules.
+exp-fill-mirror_cleft_ORCd-ungram,D23,mirror cleft ORCd,description,ungram,sg,sg,new: mirror ORCd (description pivot),yes,It's the butcher who the shoppers at the deli haggles with.
+exp-fill-mirror_cleft_ORCd-ungram,D24,mirror cleft ORCd,description,ungram,sg,sg,new: mirror ORCd (description pivot),yes,It's the glassblower who the apprentices at the studio learns from.
+exp-fill-mirror_cleft_ORCd-ungram,D25,mirror cleft ORCd,description,ungram,sg,pl,new: mirror ORCd (description pivot),yes,It's the notary who the homebuyers at the closings fawns over.
+exp-fill-mirror_cleft_ORCd-ungram,D26,mirror cleft ORCd,description,ungram,sg,pl,new: mirror ORCd (description pivot),yes,It's the cobbler who the ballerinas at the conservatories swears by.
+exp-fill-mirror_cleft_ORCd-ungram,D27,mirror cleft ORCd,description,ungram,sg,pl,new: mirror ORCd (description pivot),no,It's the forklift operator who the custodians at the warehouses covers for.
+exp-fill-mirror_cleft_ORCd-ungram,D28,mirror cleft ORCd,description,ungram,sg,pl,new: mirror ORCd (description pivot),yes,It's the pianist who the vocalists at the weddings rehearses with.
+exp-fill-mirror_cleft_ORCd-ungram,D29,mirror cleft ORCd,description,ungram,sg,pl,new: mirror ORCd (description pivot),no,It's the orthodontist who the skaters at the rinks loves.
+exp-fill-mirror_cleft_ORCd-ungram,D30,mirror cleft ORCd,description,ungram,sg,pl,new: mirror ORCd (description pivot),yes,It's the exterminator who the innkeepers at the motels blames for the ants.
+exp-fill-mirror_cleft_ORCd-ungram,D31,mirror cleft ORCd,description,ungram,sg,pl,new: mirror ORCd (description pivot),yes,It's the proofreader who the copywriters at the newspapers imitates in print.
+exp-fill-mirror_cleft_ORCd-ungram,D32,mirror cleft ORCd,description,ungram,sg,pl,new: mirror ORCd (description pivot),yes,It's the bodyguard who the starlets at the premieres hides behind.
+exp-fill-mirror_cleft_SRCsg-gram,S01,mirror cleft SRCsg,name,gram,sg,,new: mirror SRC (one-name or description pivot),yes,It's Valerie who organizes the book sale every April.
+exp-fill-mirror_cleft_SRCsg-gram,S02,mirror cleft SRCsg,name,gram,sg,,new: mirror SRC (one-name or description pivot),yes,It's Dominic who repairs the bicycles at the community center.
+exp-fill-mirror_cleft_SRCsg-gram,S03,mirror cleft SRCsg,description,gram,sg,,new: mirror SRC (one-name or description pivot),yes,It's the piano tuner who restores the antique pianos downtown.
+exp-fill-mirror_cleft_SRCsg-gram,S04,mirror cleft SRCsg,description,gram,sg,,new: mirror SRC (one-name or description pivot),yes,It's the archivist who catalogs the old maps in the basement.
+exp-fill-mirror_cleft_SRCsg-ungram,S05,mirror cleft SRCsg,name,ungram,pl,,new: mirror SRC (one-name or description pivot),yes,It's Gabriel who drive the shuttle to the airport every morning.
+exp-fill-mirror_cleft_SRCsg-ungram,S06,mirror cleft SRCsg,name,ungram,pl,,new: mirror SRC (one-name or description pivot),yes,It's Rosalind who sew the costumes for the winter pageant.
+exp-fill-mirror_cleft_SRCsg-ungram,S07,mirror cleft SRCsg,description,ungram,pl,,new: mirror SRC (one-name or description pivot),yes,It's the caretaker who lock the gates after closing.
+exp-fill-mirror_cleft_SRCsg-ungram,S08,mirror cleft SRCsg,description,ungram,pl,,new: mirror SRC (one-name or description pivot),yes,It's the cartographer who draw the maps for the county atlas.

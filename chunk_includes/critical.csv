@@ -1,0 +1,513 @@
+label,Group,condition,uid,item,similarity,attractor,verb,gram,sentence
+exp-crit-dissimilar-pl-pl,A,dissimilar-pl-pl,CI-01-dis-pl-pl,1,dissimilar,pl,pl,ungram,It's Emily who the officer from the checkpoints want to promote.
+exp-crit-dissimilar-pl-sg,B,dissimilar-pl-sg,CI-01-dis-pl-sg,1,dissimilar,pl,sg,gram,It's Emily who the officer from the checkpoints wants to promote.
+exp-crit-dissimilar-sg-pl,C,dissimilar-sg-pl,CI-01-dis-sg-pl,1,dissimilar,sg,pl,ungram,It's Emily who the officer from the checkpoint want to promote.
+exp-crit-dissimilar-sg-sg,D,dissimilar-sg-sg,CI-01-dis-sg-sg,1,dissimilar,sg,sg,gram,It's Emily who the officer from the checkpoint wants to promote.
+exp-crit-similar-pl-pl,E,similar-pl-pl,CI-01-sim-pl-pl,1,similar,pl,pl,ungram,It's the Marine who the officer from the checkpoints want to promote.
+exp-crit-similar-pl-sg,F,similar-pl-sg,CI-01-sim-pl-sg,1,similar,pl,sg,gram,It's the Marine who the officer from the checkpoints wants to promote.
+exp-crit-similar-sg-pl,G,similar-sg-pl,CI-01-sim-sg-pl,1,similar,sg,pl,ungram,It's the Marine who the officer from the checkpoint want to promote.
+exp-crit-similar-sg-sg,H,similar-sg-sg,CI-01-sim-sg-sg,1,similar,sg,sg,gram,It's the Marine who the officer from the checkpoint wants to promote.
+exp-crit-dissimilar-pl-pl,B,dissimilar-pl-pl,CI-02-dis-pl-pl,2,dissimilar,pl,pl,ungram,It's David who the doctor with the charts check on daily.
+exp-crit-dissimilar-pl-sg,C,dissimilar-pl-sg,CI-02-dis-pl-sg,2,dissimilar,pl,sg,gram,It's David who the doctor with the charts checks on daily.
+exp-crit-dissimilar-sg-pl,D,dissimilar-sg-pl,CI-02-dis-sg-pl,2,dissimilar,sg,pl,ungram,It's David who the doctor with the chart check on daily.
+exp-crit-dissimilar-sg-sg,E,dissimilar-sg-sg,CI-02-dis-sg-sg,2,dissimilar,sg,sg,gram,It's David who the doctor with the chart checks on daily.
+exp-crit-similar-pl-pl,F,similar-pl-pl,CI-02-sim-pl-pl,2,similar,pl,pl,ungram,It's the intern who the doctor with the charts check on daily.
+exp-crit-similar-pl-sg,G,similar-pl-sg,CI-02-sim-pl-sg,2,similar,pl,sg,gram,It's the intern who the doctor with the charts checks on daily.
+exp-crit-similar-sg-pl,H,similar-sg-pl,CI-02-sim-sg-pl,2,similar,sg,pl,ungram,It's the intern who the doctor with the chart check on daily.
+exp-crit-similar-sg-sg,A,similar-sg-sg,CI-02-sim-sg-sg,2,similar,sg,sg,gram,It's the intern who the doctor with the chart checks on daily.
+exp-crit-dissimilar-pl-pl,C,dissimilar-pl-pl,CI-03-dis-pl-pl,3,dissimilar,pl,pl,ungram,It's Ellen who the director of the theaters rely on completely.
+exp-crit-dissimilar-pl-sg,D,dissimilar-pl-sg,CI-03-dis-pl-sg,3,dissimilar,pl,sg,gram,It's Ellen who the director of the theaters relies on completely.
+exp-crit-dissimilar-sg-pl,E,dissimilar-sg-pl,CI-03-dis-sg-pl,3,dissimilar,sg,pl,ungram,It's Ellen who the director of the theater rely on completely.
+exp-crit-dissimilar-sg-sg,F,dissimilar-sg-sg,CI-03-dis-sg-sg,3,dissimilar,sg,sg,gram,It's Ellen who the director of the theater relies on completely.
+exp-crit-similar-pl-pl,G,similar-pl-pl,CI-03-sim-pl-pl,3,similar,pl,pl,ungram,It's the volunteer who the director of the theaters rely on completely.
+exp-crit-similar-pl-sg,H,similar-pl-sg,CI-03-sim-pl-sg,3,similar,pl,sg,gram,It's the volunteer who the director of the theaters relies on completely.
+exp-crit-similar-sg-pl,A,similar-sg-pl,CI-03-sim-sg-pl,3,similar,sg,pl,ungram,It's the volunteer who the director of the theater rely on completely.
+exp-crit-similar-sg-sg,B,similar-sg-sg,CI-03-sim-sg-sg,3,similar,sg,sg,gram,It's the volunteer who the director of the theater relies on completely.
+exp-crit-dissimilar-pl-pl,D,dissimilar-pl-pl,CI-04-dis-pl-pl,4,dissimilar,pl,pl,ungram,It's Michael who the coach with the playbooks like the best.
+exp-crit-dissimilar-pl-sg,E,dissimilar-pl-sg,CI-04-dis-pl-sg,4,dissimilar,pl,sg,gram,It's Michael who the coach with the playbooks likes the best.
+exp-crit-dissimilar-sg-pl,F,dissimilar-sg-pl,CI-04-dis-sg-pl,4,dissimilar,sg,pl,ungram,It's Michael who the coach with the playbook like the best.
+exp-crit-dissimilar-sg-sg,G,dissimilar-sg-sg,CI-04-dis-sg-sg,4,dissimilar,sg,sg,gram,It's Michael who the coach with the playbook likes the best.
+exp-crit-similar-pl-pl,H,similar-pl-pl,CI-04-sim-pl-pl,4,similar,pl,pl,ungram,It's the mascot who the coach with the playbooks like the best.
+exp-crit-similar-pl-sg,A,similar-pl-sg,CI-04-sim-pl-sg,4,similar,pl,sg,gram,It's the mascot who the coach with the playbooks likes the best.
+exp-crit-similar-sg-pl,B,similar-sg-pl,CI-04-sim-sg-pl,4,similar,sg,pl,ungram,It's the mascot who the coach with the playbook like the best.
+exp-crit-similar-sg-sg,C,similar-sg-sg,CI-04-sim-sg-sg,4,similar,sg,sg,gram,It's the mascot who the coach with the playbook likes the best.
+exp-crit-dissimilar-pl-pl,E,dissimilar-pl-pl,CI-05-dis-pl-pl,5,dissimilar,pl,pl,ungram,It's Monica who the driver of the convertibles see during the morning commute.
+exp-crit-dissimilar-pl-sg,F,dissimilar-pl-sg,CI-05-dis-pl-sg,5,dissimilar,pl,sg,gram,It's Monica who the driver of the convertibles sees during the morning commute.
+exp-crit-dissimilar-sg-pl,G,dissimilar-sg-pl,CI-05-dis-sg-pl,5,dissimilar,sg,pl,ungram,It's Monica who the driver of the convertible see during the morning commute.
+exp-crit-dissimilar-sg-sg,H,dissimilar-sg-sg,CI-05-dis-sg-sg,5,dissimilar,sg,sg,gram,It's Monica who the driver of the convertible sees during the morning commute.
+exp-crit-similar-pl-pl,A,similar-pl-pl,CI-05-sim-pl-pl,5,similar,pl,pl,ungram,It's the runner who the driver of the convertibles see during the morning commute.
+exp-crit-similar-pl-sg,B,similar-pl-sg,CI-05-sim-pl-sg,5,similar,pl,sg,gram,It's the runner who the driver of the convertibles sees during the morning commute.
+exp-crit-similar-sg-pl,C,similar-sg-pl,CI-05-sim-sg-pl,5,similar,sg,pl,ungram,It's the runner who the driver of the convertible see during the morning commute.
+exp-crit-similar-sg-sg,D,similar-sg-sg,CI-05-sim-sg-sg,5,similar,sg,sg,gram,It's the runner who the driver of the convertible sees during the morning commute.
+exp-crit-dissimilar-pl-pl,F,dissimilar-pl-pl,CI-06-dis-pl-pl,6,dissimilar,pl,pl,ungram,It's John who the farmer with the orchards hire to pick fruit.
+exp-crit-dissimilar-pl-sg,G,dissimilar-pl-sg,CI-06-dis-pl-sg,6,dissimilar,pl,sg,gram,It's John who the farmer with the orchards hires to pick fruit.
+exp-crit-dissimilar-sg-pl,H,dissimilar-sg-pl,CI-06-dis-sg-pl,6,dissimilar,sg,pl,ungram,It's John who the farmer with the orchard hire to pick fruit.
+exp-crit-dissimilar-sg-sg,A,dissimilar-sg-sg,CI-06-dis-sg-sg,6,dissimilar,sg,sg,gram,It's John who the farmer with the orchard hires to pick fruit.
+exp-crit-similar-pl-pl,B,similar-pl-pl,CI-06-sim-pl-pl,6,similar,pl,pl,ungram,It's the drifter who the farmer with the orchards hire to pick fruit.
+exp-crit-similar-pl-sg,C,similar-pl-sg,CI-06-sim-pl-sg,6,similar,pl,sg,gram,It's the drifter who the farmer with the orchards hires to pick fruit.
+exp-crit-similar-sg-pl,D,similar-sg-pl,CI-06-sim-sg-pl,6,similar,sg,pl,ungram,It's the drifter who the farmer with the orchard hire to pick fruit.
+exp-crit-similar-sg-sg,E,similar-sg-sg,CI-06-sim-sg-sg,6,similar,sg,sg,gram,It's the drifter who the farmer with the orchard hires to pick fruit.
+exp-crit-dissimilar-pl-pl,G,dissimilar-pl-pl,CI-07-dis-pl-pl,7,dissimilar,pl,pl,ungram,It's Megan who the administrator of the hospitals depend on to balance the books.
+exp-crit-dissimilar-pl-sg,H,dissimilar-pl-sg,CI-07-dis-pl-sg,7,dissimilar,pl,sg,gram,It's Megan who the administrator of the hospitals depends on to balance the books.
+exp-crit-dissimilar-sg-pl,A,dissimilar-sg-pl,CI-07-dis-sg-pl,7,dissimilar,sg,pl,ungram,It's Megan who the administrator of the hospital depend on to balance the books.
+exp-crit-dissimilar-sg-sg,B,dissimilar-sg-sg,CI-07-dis-sg-sg,7,dissimilar,sg,sg,gram,It's Megan who the administrator of the hospital depends on to balance the books.
+exp-crit-similar-pl-pl,C,similar-pl-pl,CI-07-sim-pl-pl,7,similar,pl,pl,ungram,It's the accountant who the administrator of the hospitals depend on to balance the books.
+exp-crit-similar-pl-sg,D,similar-pl-sg,CI-07-sim-pl-sg,7,similar,pl,sg,gram,It's the accountant who the administrator of the hospitals depends on to balance the books.
+exp-crit-similar-sg-pl,E,similar-sg-pl,CI-07-sim-sg-pl,7,similar,sg,pl,ungram,It's the accountant who the administrator of the hospital depend on to balance the books.
+exp-crit-similar-sg-sg,F,similar-sg-sg,CI-07-sim-sg-sg,7,similar,sg,sg,gram,It's the accountant who the administrator of the hospital depends on to balance the books.
+exp-crit-dissimilar-pl-pl,H,dissimilar-pl-pl,CI-08-dis-pl-pl,8,dissimilar,pl,pl,ungram,It's Robert who the researcher with the patents spend the most time with.
+exp-crit-dissimilar-pl-sg,A,dissimilar-pl-sg,CI-08-dis-pl-sg,8,dissimilar,pl,sg,gram,It's Robert who the researcher with the patents spends the most time with.
+exp-crit-dissimilar-sg-pl,B,dissimilar-sg-pl,CI-08-dis-sg-pl,8,dissimilar,sg,pl,ungram,It's Robert who the researcher with the patent spend the most time with.
+exp-crit-dissimilar-sg-sg,C,dissimilar-sg-sg,CI-08-dis-sg-sg,8,dissimilar,sg,sg,gram,It's Robert who the researcher with the patent spends the most time with.
+exp-crit-similar-pl-pl,D,similar-pl-pl,CI-08-sim-pl-pl,8,similar,pl,pl,ungram,It's the colleague who the researcher with the patents spend the most time with.
+exp-crit-similar-pl-sg,E,similar-pl-sg,CI-08-sim-pl-sg,8,similar,pl,sg,gram,It's the colleague who the researcher with the patents spends the most time with.
+exp-crit-similar-sg-pl,F,similar-sg-pl,CI-08-sim-sg-pl,8,similar,sg,pl,ungram,It's the colleague who the researcher with the patent spend the most time with.
+exp-crit-similar-sg-sg,G,similar-sg-sg,CI-08-sim-sg-sg,8,similar,sg,sg,gram,It's the colleague who the researcher with the patent spends the most time with.
+exp-crit-dissimilar-pl-pl,A,dissimilar-pl-pl,CI-09-dis-pl-pl,9,dissimilar,pl,pl,ungram,It's Laura who the aide in the offices report to directly.
+exp-crit-dissimilar-pl-sg,B,dissimilar-pl-sg,CI-09-dis-pl-sg,9,dissimilar,pl,sg,gram,It's Laura who the aide in the offices reports to directly.
+exp-crit-dissimilar-sg-pl,C,dissimilar-sg-pl,CI-09-dis-sg-pl,9,dissimilar,sg,pl,ungram,It's Laura who the aide in the office report to directly.
+exp-crit-dissimilar-sg-sg,D,dissimilar-sg-sg,CI-09-dis-sg-sg,9,dissimilar,sg,sg,gram,It's Laura who the aide in the office reports to directly.
+exp-crit-similar-pl-pl,E,similar-pl-pl,CI-09-sim-pl-pl,9,similar,pl,pl,ungram,It's the coach who the aide in the offices report to directly.
+exp-crit-similar-pl-sg,F,similar-pl-sg,CI-09-sim-pl-sg,9,similar,pl,sg,gram,It's the coach who the aide in the offices reports to directly.
+exp-crit-similar-sg-pl,G,similar-sg-pl,CI-09-sim-sg-pl,9,similar,sg,pl,ungram,It's the coach who the aide in the office report to directly.
+exp-crit-similar-sg-sg,H,similar-sg-sg,CI-09-sim-sg-sg,9,similar,sg,sg,gram,It's the coach who the aide in the office reports to directly.
+exp-crit-dissimilar-pl-pl,B,dissimilar-pl-pl,CI-10-dis-pl-pl,10,dissimilar,pl,pl,ungram,It's James who the server with the bracelets hate the most.
+exp-crit-dissimilar-pl-sg,C,dissimilar-pl-sg,CI-10-dis-pl-sg,10,dissimilar,pl,sg,gram,It's James who the server with the bracelets hates the most.
+exp-crit-dissimilar-sg-pl,D,dissimilar-sg-pl,CI-10-dis-sg-pl,10,dissimilar,sg,pl,ungram,It's James who the server with the bracelet hate the most.
+exp-crit-dissimilar-sg-sg,E,dissimilar-sg-sg,CI-10-dis-sg-sg,10,dissimilar,sg,sg,gram,It's James who the server with the bracelet hates the most.
+exp-crit-similar-pl-pl,F,similar-pl-pl,CI-10-sim-pl-pl,10,similar,pl,pl,ungram,It's the dentist who the server with the bracelets hate the most.
+exp-crit-similar-pl-sg,G,similar-pl-sg,CI-10-sim-pl-sg,10,similar,pl,sg,gram,It's the dentist who the server with the bracelets hates the most.
+exp-crit-similar-sg-pl,H,similar-sg-pl,CI-10-sim-sg-pl,10,similar,sg,pl,ungram,It's the dentist who the server with the bracelet hate the most.
+exp-crit-similar-sg-sg,A,similar-sg-sg,CI-10-sim-sg-sg,10,similar,sg,sg,gram,It's the dentist who the server with the bracelet hates the most.
+exp-crit-dissimilar-pl-pl,C,dissimilar-pl-pl,CI-11-dis-pl-pl,11,dissimilar,pl,pl,ungram,It's Hannah who the host of the shows praise so warmly.
+exp-crit-dissimilar-pl-sg,D,dissimilar-pl-sg,CI-11-dis-pl-sg,11,dissimilar,pl,sg,gram,It's Hannah who the host of the shows praises so warmly.
+exp-crit-dissimilar-sg-pl,E,dissimilar-sg-pl,CI-11-dis-sg-pl,11,dissimilar,sg,pl,ungram,It's Hannah who the host of the show praise so warmly.
+exp-crit-dissimilar-sg-sg,F,dissimilar-sg-sg,CI-11-dis-sg-sg,11,dissimilar,sg,sg,gram,It's Hannah who the host of the show praises so warmly.
+exp-crit-similar-pl-pl,G,similar-pl-pl,CI-11-sim-pl-pl,11,similar,pl,pl,ungram,It's the folk dancer who the host of the shows praise so warmly.
+exp-crit-similar-pl-sg,H,similar-pl-sg,CI-11-sim-pl-sg,11,similar,pl,sg,gram,It's the folk dancer who the host of the shows praises so warmly.
+exp-crit-similar-sg-pl,A,similar-sg-pl,CI-11-sim-sg-pl,11,similar,sg,pl,ungram,It's the folk dancer who the host of the show praise so warmly.
+exp-crit-similar-sg-sg,B,similar-sg-sg,CI-11-sim-sg-sg,11,similar,sg,sg,gram,It's the folk dancer who the host of the show praises so warmly.
+exp-crit-dissimilar-pl-pl,D,dissimilar-pl-pl,CI-12-dis-pl-pl,12,dissimilar,pl,pl,ungram,It's Brian who the activist with the banners criticize so harshly.
+exp-crit-dissimilar-pl-sg,E,dissimilar-pl-sg,CI-12-dis-pl-sg,12,dissimilar,pl,sg,gram,It's Brian who the activist with the banners criticizes so harshly.
+exp-crit-dissimilar-sg-pl,F,dissimilar-sg-pl,CI-12-dis-sg-pl,12,dissimilar,sg,pl,ungram,It's Brian who the activist with the banner criticize so harshly.
+exp-crit-dissimilar-sg-sg,G,dissimilar-sg-sg,CI-12-dis-sg-sg,12,dissimilar,sg,sg,gram,It's Brian who the activist with the banner criticizes so harshly.
+exp-crit-similar-pl-pl,H,similar-pl-pl,CI-12-sim-pl-pl,12,similar,pl,pl,ungram,It's the celebrity who the activist with the banners criticize so harshly.
+exp-crit-similar-pl-sg,A,similar-pl-sg,CI-12-sim-pl-sg,12,similar,pl,sg,gram,It's the celebrity who the activist with the banners criticizes so harshly.
+exp-crit-similar-sg-pl,B,similar-sg-pl,CI-12-sim-sg-pl,12,similar,sg,pl,ungram,It's the celebrity who the activist with the banner criticize so harshly.
+exp-crit-similar-sg-sg,C,similar-sg-sg,CI-12-sim-sg-sg,12,similar,sg,sg,gram,It's the celebrity who the activist with the banner criticizes so harshly.
+exp-crit-dissimilar-pl-pl,E,dissimilar-pl-pl,CI-13-dis-pl-pl,13,dissimilar,pl,pl,ungram,It's Julia who the politician behind the amendments consult during a crisis.
+exp-crit-dissimilar-pl-sg,F,dissimilar-pl-sg,CI-13-dis-pl-sg,13,dissimilar,pl,sg,gram,It's Julia who the politician behind the amendments consults during a crisis.
+exp-crit-dissimilar-sg-pl,G,dissimilar-sg-pl,CI-13-dis-sg-pl,13,dissimilar,sg,pl,ungram,It's Julia who the politician behind the amendment consult during a crisis.
+exp-crit-dissimilar-sg-sg,H,dissimilar-sg-sg,CI-13-dis-sg-sg,13,dissimilar,sg,sg,gram,It's Julia who the politician behind the amendment consults during a crisis.
+exp-crit-similar-pl-pl,A,similar-pl-pl,CI-13-sim-pl-pl,13,similar,pl,pl,ungram,It's the publicist who the politician behind the amendments consult during a crisis.
+exp-crit-similar-pl-sg,B,similar-pl-sg,CI-13-sim-pl-sg,13,similar,pl,sg,gram,It's the publicist who the politician behind the amendments consults during a crisis.
+exp-crit-similar-sg-pl,C,similar-sg-pl,CI-13-sim-sg-pl,13,similar,sg,pl,ungram,It's the publicist who the politician behind the amendment consult during a crisis.
+exp-crit-similar-sg-sg,D,similar-sg-sg,CI-13-sim-sg-sg,13,similar,sg,sg,gram,It's the publicist who the politician behind the amendment consults during a crisis.
+exp-crit-dissimilar-pl-pl,F,dissimilar-pl-pl,CI-14-dis-pl-pl,14,dissimilar,pl,pl,ungram,It's Kevin who the producer of the films consider the safest bet.
+exp-crit-dissimilar-pl-sg,G,dissimilar-pl-sg,CI-14-dis-pl-sg,14,dissimilar,pl,sg,gram,It's Kevin who the producer of the films considers the safest bet.
+exp-crit-dissimilar-sg-pl,H,dissimilar-sg-pl,CI-14-dis-sg-pl,14,dissimilar,sg,pl,ungram,It's Kevin who the producer of the film consider the safest bet.
+exp-crit-dissimilar-sg-sg,A,dissimilar-sg-sg,CI-14-dis-sg-sg,14,dissimilar,sg,sg,gram,It's Kevin who the producer of the film considers the safest bet.
+exp-crit-similar-pl-pl,B,similar-pl-pl,CI-14-sim-pl-pl,14,similar,pl,pl,ungram,It's the comedian who the producer of the films consider the safest bet.
+exp-crit-similar-pl-sg,C,similar-pl-sg,CI-14-sim-pl-sg,14,similar,pl,sg,gram,It's the comedian who the producer of the films considers the safest bet.
+exp-crit-similar-sg-pl,D,similar-sg-pl,CI-14-sim-sg-pl,14,similar,sg,pl,ungram,It's the comedian who the producer of the film consider the safest bet.
+exp-crit-similar-sg-sg,E,similar-sg-sg,CI-14-sim-sg-sg,14,similar,sg,sg,gram,It's the comedian who the producer of the film considers the safest bet.
+exp-crit-dissimilar-pl-pl,G,dissimilar-pl-pl,CI-15-dis-pl-pl,15,dissimilar,pl,pl,ungram,It's Karen who the ranger with the radios keep on hand during droughts.
+exp-crit-dissimilar-pl-sg,H,dissimilar-pl-sg,CI-15-dis-pl-sg,15,dissimilar,pl,sg,gram,It's Karen who the ranger with the radios keeps on hand during droughts.
+exp-crit-dissimilar-sg-pl,A,dissimilar-sg-pl,CI-15-dis-sg-pl,15,dissimilar,sg,pl,ungram,It's Karen who the ranger with the radio keep on hand during droughts.
+exp-crit-dissimilar-sg-sg,B,dissimilar-sg-sg,CI-15-dis-sg-sg,15,dissimilar,sg,sg,gram,It's Karen who the ranger with the radio keeps on hand during droughts.
+exp-crit-similar-pl-pl,C,similar-pl-pl,CI-15-sim-pl-pl,15,similar,pl,pl,ungram,It's the firefighter who the ranger with the radios keep on hand during droughts.
+exp-crit-similar-pl-sg,D,similar-pl-sg,CI-15-sim-pl-sg,15,similar,pl,sg,gram,It's the firefighter who the ranger with the radios keeps on hand during droughts.
+exp-crit-similar-sg-pl,E,similar-sg-pl,CI-15-sim-sg-pl,15,similar,sg,pl,ungram,It's the firefighter who the ranger with the radio keep on hand during droughts.
+exp-crit-similar-sg-sg,F,similar-sg-sg,CI-15-sim-sg-sg,15,similar,sg,sg,gram,It's the firefighter who the ranger with the radio keeps on hand during droughts.
+exp-crit-dissimilar-pl-pl,H,dissimilar-pl-pl,CI-16-dis-pl-pl,16,dissimilar,pl,pl,ungram,It's Steven who the worker with the grievances distrust the most.
+exp-crit-dissimilar-pl-sg,A,dissimilar-pl-sg,CI-16-dis-pl-sg,16,dissimilar,pl,sg,gram,It's Steven who the worker with the grievances distrusts the most.
+exp-crit-dissimilar-sg-pl,B,dissimilar-sg-pl,CI-16-dis-sg-pl,16,dissimilar,sg,pl,ungram,It's Steven who the worker with the grievance distrust the most.
+exp-crit-dissimilar-sg-sg,C,dissimilar-sg-sg,CI-16-dis-sg-sg,16,dissimilar,sg,sg,gram,It's Steven who the worker with the grievance distrusts the most.
+exp-crit-similar-pl-pl,D,similar-pl-pl,CI-16-sim-pl-pl,16,similar,pl,pl,ungram,It's the consultant who the worker with the grievances distrust the most.
+exp-crit-similar-pl-sg,E,similar-pl-sg,CI-16-sim-pl-sg,16,similar,pl,sg,gram,It's the consultant who the worker with the grievances distrusts the most.
+exp-crit-similar-sg-pl,F,similar-sg-pl,CI-16-sim-sg-pl,16,similar,sg,pl,ungram,It's the consultant who the worker with the grievance distrust the most.
+exp-crit-similar-sg-sg,G,similar-sg-sg,CI-16-sim-sg-sg,16,similar,sg,sg,gram,It's the consultant who the worker with the grievance distrusts the most.
+exp-crit-dissimilar-pl-pl,A,dissimilar-pl-pl,CI-17-dis-pl-pl,17,dissimilar,pl,pl,ungram,It's Lisa who the candidate with the endorsements consult every morning.
+exp-crit-dissimilar-pl-sg,B,dissimilar-pl-sg,CI-17-dis-pl-sg,17,dissimilar,pl,sg,gram,It's Lisa who the candidate with the endorsements consults every morning.
+exp-crit-dissimilar-sg-pl,C,dissimilar-sg-pl,CI-17-dis-sg-pl,17,dissimilar,sg,pl,ungram,It's Lisa who the candidate with the endorsement consult every morning.
+exp-crit-dissimilar-sg-sg,D,dissimilar-sg-sg,CI-17-dis-sg-sg,17,dissimilar,sg,sg,gram,It's Lisa who the candidate with the endorsement consults every morning.
+exp-crit-similar-pl-pl,E,similar-pl-pl,CI-17-sim-pl-pl,17,similar,pl,pl,ungram,It's the lawyer who the candidate with the endorsements consult every morning.
+exp-crit-similar-pl-sg,F,similar-pl-sg,CI-17-sim-pl-sg,17,similar,pl,sg,gram,It's the lawyer who the candidate with the endorsements consults every morning.
+exp-crit-similar-sg-pl,G,similar-sg-pl,CI-17-sim-sg-pl,17,similar,sg,pl,ungram,It's the lawyer who the candidate with the endorsement consult every morning.
+exp-crit-similar-sg-sg,H,similar-sg-sg,CI-17-sim-sg-sg,17,similar,sg,sg,gram,It's the lawyer who the candidate with the endorsement consults every morning.
+exp-crit-dissimilar-pl-pl,B,dissimilar-pl-pl,CI-18-dis-pl-pl,18,dissimilar,pl,pl,ungram,It's Mark who the landlord of the buildings strongly disapprove of.
+exp-crit-dissimilar-pl-sg,C,dissimilar-pl-sg,CI-18-dis-pl-sg,18,dissimilar,pl,sg,gram,It's Mark who the landlord of the buildings strongly disapproves of.
+exp-crit-dissimilar-sg-pl,D,dissimilar-sg-pl,CI-18-dis-sg-pl,18,dissimilar,sg,pl,ungram,It's Mark who the landlord of the building strongly disapprove of.
+exp-crit-dissimilar-sg-sg,E,dissimilar-sg-sg,CI-18-dis-sg-sg,18,dissimilar,sg,sg,gram,It's Mark who the landlord of the building strongly disapproves of.
+exp-crit-similar-pl-pl,F,similar-pl-pl,CI-18-sim-pl-pl,18,similar,pl,pl,ungram,It's the mayor who the landlord of the buildings strongly disapprove of.
+exp-crit-similar-pl-sg,G,similar-pl-sg,CI-18-sim-pl-sg,18,similar,pl,sg,gram,It's the mayor who the landlord of the buildings strongly disapproves of.
+exp-crit-similar-sg-pl,H,similar-sg-pl,CI-18-sim-sg-pl,18,similar,sg,pl,ungram,It's the mayor who the landlord of the building strongly disapprove of.
+exp-crit-similar-sg-sg,A,similar-sg-sg,CI-18-sim-sg-sg,18,similar,sg,sg,gram,It's the mayor who the landlord of the building strongly disapproves of.
+exp-crit-dissimilar-pl-pl,C,dissimilar-pl-pl,CI-19-dis-pl-pl,19,dissimilar,pl,pl,ungram,It's Amy who the prisoner with the scars find so entertaining.
+exp-crit-dissimilar-pl-sg,D,dissimilar-pl-sg,CI-19-dis-pl-sg,19,dissimilar,pl,sg,gram,It's Amy who the prisoner with the scars finds so entertaining.
+exp-crit-dissimilar-sg-pl,E,dissimilar-sg-pl,CI-19-dis-sg-pl,19,dissimilar,sg,pl,ungram,It's Amy who the prisoner with the scar find so entertaining.
+exp-crit-dissimilar-sg-sg,F,dissimilar-sg-sg,CI-19-dis-sg-sg,19,dissimilar,sg,sg,gram,It's Amy who the prisoner with the scar finds so entertaining.
+exp-crit-similar-pl-pl,G,similar-pl-pl,CI-19-sim-pl-pl,19,similar,pl,pl,ungram,It's the guard who the prisoner with the scars find so entertaining.
+exp-crit-similar-pl-sg,H,similar-pl-sg,CI-19-sim-pl-sg,19,similar,pl,sg,gram,It's the guard who the prisoner with the scars finds so entertaining.
+exp-crit-similar-sg-pl,A,similar-sg-pl,CI-19-sim-sg-pl,19,similar,sg,pl,ungram,It's the guard who the prisoner with the scar find so entertaining.
+exp-crit-similar-sg-sg,B,similar-sg-sg,CI-19-sim-sg-sg,19,similar,sg,sg,gram,It's the guard who the prisoner with the scar finds so entertaining.
+exp-crit-dissimilar-pl-pl,D,dissimilar-pl-pl,CI-20-dis-pl-pl,20,dissimilar,pl,pl,ungram,It's Paul who the smuggler with the boats employ in Brazil.
+exp-crit-dissimilar-pl-sg,E,dissimilar-pl-sg,CI-20-dis-pl-sg,20,dissimilar,pl,sg,gram,It's Paul who the smuggler with the boats employs in Brazil.
+exp-crit-dissimilar-sg-pl,F,dissimilar-sg-pl,CI-20-dis-sg-pl,20,dissimilar,sg,pl,ungram,It's Paul who the smuggler with the boat employ in Brazil.
+exp-crit-dissimilar-sg-sg,G,dissimilar-sg-sg,CI-20-dis-sg-sg,20,dissimilar,sg,sg,gram,It's Paul who the smuggler with the boat employs in Brazil.
+exp-crit-similar-pl-pl,H,similar-pl-pl,CI-20-sim-pl-pl,20,similar,pl,pl,ungram,It's the pilot who the smuggler with the boats employ in Brazil.
+exp-crit-similar-pl-sg,A,similar-pl-sg,CI-20-sim-pl-sg,20,similar,pl,sg,gram,It's the pilot who the smuggler with the boats employs in Brazil.
+exp-crit-similar-sg-pl,B,similar-sg-pl,CI-20-sim-sg-pl,20,similar,sg,pl,ungram,It's the pilot who the smuggler with the boat employ in Brazil.
+exp-crit-similar-sg-sg,C,similar-sg-sg,CI-20-sim-sg-sg,20,similar,sg,sg,gram,It's the pilot who the smuggler with the boat employs in Brazil.
+exp-crit-dissimilar-pl-pl,E,dissimilar-pl-pl,CI-21-dis-pl-pl,21,dissimilar,pl,pl,ungram,It's Anna who the teacher at the academies tutor in algebra.
+exp-crit-dissimilar-pl-sg,F,dissimilar-pl-sg,CI-21-dis-pl-sg,21,dissimilar,pl,sg,gram,It's Anna who the teacher at the academies tutors in algebra.
+exp-crit-dissimilar-sg-pl,G,dissimilar-sg-pl,CI-21-dis-sg-pl,21,dissimilar,sg,pl,ungram,It's Anna who the teacher at the academy tutor in algebra.
+exp-crit-dissimilar-sg-sg,H,dissimilar-sg-sg,CI-21-dis-sg-sg,21,dissimilar,sg,sg,gram,It's Anna who the teacher at the academy tutors in algebra.
+exp-crit-similar-pl-pl,A,similar-pl-pl,CI-21-sim-pl-pl,21,similar,pl,pl,ungram,It's the gymnast who the teacher at the academies tutor in algebra.
+exp-crit-similar-pl-sg,B,similar-pl-sg,CI-21-sim-pl-sg,21,similar,pl,sg,gram,It's the gymnast who the teacher at the academies tutors in algebra.
+exp-crit-similar-sg-pl,C,similar-sg-pl,CI-21-sim-sg-pl,21,similar,sg,pl,ungram,It's the gymnast who the teacher at the academy tutor in algebra.
+exp-crit-similar-sg-sg,D,similar-sg-sg,CI-21-sim-sg-sg,21,similar,sg,sg,gram,It's the gymnast who the teacher at the academy tutors in algebra.
+exp-crit-dissimilar-pl-pl,F,dissimilar-pl-pl,CI-22-dis-pl-pl,22,dissimilar,pl,pl,ungram,It's Daniel who the critic of the plays complain about.
+exp-crit-dissimilar-pl-sg,G,dissimilar-pl-sg,CI-22-dis-pl-sg,22,dissimilar,pl,sg,gram,It's Daniel who the critic of the plays complains about.
+exp-crit-dissimilar-sg-pl,H,dissimilar-sg-pl,CI-22-dis-sg-pl,22,dissimilar,sg,pl,ungram,It's Daniel who the critic of the play complain about.
+exp-crit-dissimilar-sg-sg,A,dissimilar-sg-sg,CI-22-dis-sg-sg,22,dissimilar,sg,sg,gram,It's Daniel who the critic of the play complains about.
+exp-crit-similar-pl-pl,B,similar-pl-pl,CI-22-sim-pl-pl,22,similar,pl,pl,ungram,It's the columnist who the critic of the plays complain about.
+exp-crit-similar-pl-sg,C,similar-pl-sg,CI-22-sim-pl-sg,22,similar,pl,sg,gram,It's the columnist who the critic of the plays complains about.
+exp-crit-similar-sg-pl,D,similar-sg-pl,CI-22-sim-sg-pl,22,similar,sg,pl,ungram,It's the columnist who the critic of the play complain about.
+exp-crit-similar-sg-sg,E,similar-sg-sg,CI-22-sim-sg-sg,22,similar,sg,sg,gram,It's the columnist who the critic of the play complains about.
+exp-crit-dissimilar-pl-pl,G,dissimilar-pl-pl,CI-23-dis-pl-pl,23,dissimilar,pl,pl,ungram,It's Claire who the choreographer of the musicals work with.
+exp-crit-dissimilar-pl-sg,H,dissimilar-pl-sg,CI-23-dis-pl-sg,23,dissimilar,pl,sg,gram,It's Claire who the choreographer of the musicals works with.
+exp-crit-dissimilar-sg-pl,A,dissimilar-sg-pl,CI-23-dis-sg-pl,23,dissimilar,sg,pl,ungram,It's Claire who the choreographer of the musical work with.
+exp-crit-dissimilar-sg-sg,B,dissimilar-sg-sg,CI-23-dis-sg-sg,23,dissimilar,sg,sg,gram,It's Claire who the choreographer of the musical works with.
+exp-crit-similar-pl-pl,C,similar-pl-pl,CI-23-sim-pl-pl,23,similar,pl,pl,ungram,It's the cheerleader who the choreographer of the musicals work with.
+exp-crit-similar-pl-sg,D,similar-pl-sg,CI-23-sim-pl-sg,23,similar,pl,sg,gram,It's the cheerleader who the choreographer of the musicals works with.
+exp-crit-similar-sg-pl,E,similar-sg-pl,CI-23-sim-sg-pl,23,similar,sg,pl,ungram,It's the cheerleader who the choreographer of the musical work with.
+exp-crit-similar-sg-sg,F,similar-sg-sg,CI-23-sim-sg-sg,23,similar,sg,sg,gram,It's the cheerleader who the choreographer of the musical works with.
+exp-crit-dissimilar-pl-pl,H,dissimilar-pl-pl,CI-24-dis-pl-pl,24,dissimilar,pl,pl,ungram,It's Eric who the survivor of the storms meet with weekly.
+exp-crit-dissimilar-pl-sg,A,dissimilar-pl-sg,CI-24-dis-pl-sg,24,dissimilar,pl,sg,gram,It's Eric who the survivor of the storms meets with weekly.
+exp-crit-dissimilar-sg-pl,B,dissimilar-sg-pl,CI-24-dis-sg-pl,24,dissimilar,sg,pl,ungram,It's Eric who the survivor of the storm meet with weekly.
+exp-crit-dissimilar-sg-sg,C,dissimilar-sg-sg,CI-24-dis-sg-sg,24,dissimilar,sg,sg,gram,It's Eric who the survivor of the storm meets with weekly.
+exp-crit-similar-pl-pl,D,similar-pl-pl,CI-24-sim-pl-pl,24,similar,pl,pl,ungram,It's the pastor who the survivor of the storms meet with weekly.
+exp-crit-similar-pl-sg,E,similar-pl-sg,CI-24-sim-pl-sg,24,similar,pl,sg,gram,It's the pastor who the survivor of the storms meets with weekly.
+exp-crit-similar-sg-pl,F,similar-sg-pl,CI-24-sim-sg-pl,24,similar,sg,pl,ungram,It's the pastor who the survivor of the storm meet with weekly.
+exp-crit-similar-sg-sg,G,similar-sg-sg,CI-24-sim-sg-sg,24,similar,sg,sg,gram,It's the pastor who the survivor of the storm meets with weekly.
+exp-crit-dissimilar-pl-pl,A,dissimilar-pl-pl,CI-25-dis-pl-pl,25,dissimilar,pl,pl,ungram,It's Emma who the donor behind the grants support so generously.
+exp-crit-dissimilar-pl-sg,B,dissimilar-pl-sg,CI-25-dis-pl-sg,25,dissimilar,pl,sg,gram,It's Emma who the donor behind the grants supports so generously.
+exp-crit-dissimilar-sg-pl,C,dissimilar-sg-pl,CI-25-dis-sg-pl,25,dissimilar,sg,pl,ungram,It's Emma who the donor behind the grant support so generously.
+exp-crit-dissimilar-sg-sg,D,dissimilar-sg-sg,CI-25-dis-sg-sg,25,dissimilar,sg,sg,gram,It's Emma who the donor behind the grant supports so generously.
+exp-crit-similar-pl-pl,E,similar-pl-pl,CI-25-sim-pl-pl,25,similar,pl,pl,ungram,It's the sculptor who the donor behind the grants support so generously.
+exp-crit-similar-pl-sg,F,similar-pl-sg,CI-25-sim-pl-sg,25,similar,pl,sg,gram,It's the sculptor who the donor behind the grants supports so generously.
+exp-crit-similar-sg-pl,G,similar-sg-pl,CI-25-sim-sg-pl,25,similar,sg,pl,ungram,It's the sculptor who the donor behind the grant support so generously.
+exp-crit-similar-sg-sg,H,similar-sg-sg,CI-25-sim-sg-sg,25,similar,sg,sg,gram,It's the sculptor who the donor behind the grant supports so generously.
+exp-crit-dissimilar-pl-pl,B,dissimilar-pl-pl,CI-26-dis-pl-pl,26,dissimilar,pl,pl,ungram,It's Peter who the reviewer at the magazines praise so highly.
+exp-crit-dissimilar-pl-sg,C,dissimilar-pl-sg,CI-26-dis-pl-sg,26,dissimilar,pl,sg,gram,It's Peter who the reviewer at the magazines praises so highly.
+exp-crit-dissimilar-sg-pl,D,dissimilar-sg-pl,CI-26-dis-sg-pl,26,dissimilar,sg,pl,ungram,It's Peter who the reviewer at the magazine praise so highly.
+exp-crit-dissimilar-sg-sg,E,dissimilar-sg-sg,CI-26-dis-sg-sg,26,dissimilar,sg,sg,gram,It's Peter who the reviewer at the magazine praises so highly.
+exp-crit-similar-pl-pl,F,similar-pl-pl,CI-26-sim-pl-pl,26,similar,pl,pl,ungram,It's the musician who the reviewer at the magazines praise so highly.
+exp-crit-similar-pl-sg,G,similar-pl-sg,CI-26-sim-pl-sg,26,similar,pl,sg,gram,It's the musician who the reviewer at the magazines praises so highly.
+exp-crit-similar-sg-pl,H,similar-sg-pl,CI-26-sim-sg-pl,26,similar,sg,pl,ungram,It's the musician who the reviewer at the magazine praise so highly.
+exp-crit-similar-sg-sg,A,similar-sg-sg,CI-26-sim-sg-sg,26,similar,sg,sg,gram,It's the musician who the reviewer at the magazine praises so highly.
+exp-crit-dissimilar-pl-pl,C,dissimilar-pl-pl,CI-27-dis-pl-pl,27,dissimilar,pl,pl,ungram,It's Grace who the librarian at the archives recommend most often.
+exp-crit-dissimilar-pl-sg,D,dissimilar-pl-sg,CI-27-dis-pl-sg,27,dissimilar,pl,sg,gram,It's Grace who the librarian at the archives recommends most often.
+exp-crit-dissimilar-sg-pl,E,dissimilar-sg-pl,CI-27-dis-sg-pl,27,dissimilar,sg,pl,ungram,It's Grace who the librarian at the archive recommend most often.
+exp-crit-dissimilar-sg-sg,F,dissimilar-sg-sg,CI-27-dis-sg-sg,27,dissimilar,sg,sg,gram,It's Grace who the librarian at the archive recommends most often.
+exp-crit-similar-pl-pl,G,similar-pl-pl,CI-27-sim-pl-pl,27,similar,pl,pl,ungram,It's the author who the librarian at the archives recommend most often.
+exp-crit-similar-pl-sg,H,similar-pl-sg,CI-27-sim-pl-sg,27,similar,pl,sg,gram,It's the author who the librarian at the archives recommends most often.
+exp-crit-similar-sg-pl,A,similar-sg-pl,CI-27-sim-sg-pl,27,similar,sg,pl,ungram,It's the author who the librarian at the archive recommend most often.
+exp-crit-similar-sg-sg,B,similar-sg-sg,CI-27-sim-sg-sg,27,similar,sg,sg,gram,It's the author who the librarian at the archive recommends most often.
+exp-crit-dissimilar-pl-pl,D,dissimilar-pl-pl,CI-28-dis-pl-pl,28,dissimilar,pl,pl,ungram,It's Thomas who the listener of the podcasts trust the most.
+exp-crit-dissimilar-pl-sg,E,dissimilar-pl-sg,CI-28-dis-pl-sg,28,dissimilar,pl,sg,gram,It's Thomas who the listener of the podcasts trusts the most.
+exp-crit-dissimilar-sg-pl,F,dissimilar-sg-pl,CI-28-dis-sg-pl,28,dissimilar,sg,pl,ungram,It's Thomas who the listener of the podcast trust the most.
+exp-crit-dissimilar-sg-sg,G,dissimilar-sg-sg,CI-28-dis-sg-sg,28,dissimilar,sg,sg,gram,It's Thomas who the listener of the podcast trusts the most.
+exp-crit-similar-pl-pl,H,similar-pl-pl,CI-28-sim-pl-pl,28,similar,pl,pl,ungram,It's the commentator who the listener of the podcasts trust the most.
+exp-crit-similar-pl-sg,A,similar-pl-sg,CI-28-sim-pl-sg,28,similar,pl,sg,gram,It's the commentator who the listener of the podcasts trusts the most.
+exp-crit-similar-sg-pl,B,similar-sg-pl,CI-28-sim-sg-pl,28,similar,sg,pl,ungram,It's the commentator who the listener of the podcast trust the most.
+exp-crit-similar-sg-sg,C,similar-sg-sg,CI-28-sim-sg-sg,28,similar,sg,sg,gram,It's the commentator who the listener of the podcast trusts the most.
+exp-crit-dissimilar-pl-pl,E,dissimilar-pl-pl,CI-29-dis-pl-pl,29,dissimilar,pl,pl,ungram,It's Helen who the editor of the journals appreciate the most.
+exp-crit-dissimilar-pl-sg,F,dissimilar-pl-sg,CI-29-dis-pl-sg,29,dissimilar,pl,sg,gram,It's Helen who the editor of the journals appreciates the most.
+exp-crit-dissimilar-sg-pl,G,dissimilar-sg-pl,CI-29-dis-sg-pl,29,dissimilar,sg,pl,ungram,It's Helen who the editor of the journal appreciate the most.
+exp-crit-dissimilar-sg-sg,H,dissimilar-sg-sg,CI-29-dis-sg-sg,29,dissimilar,sg,sg,gram,It's Helen who the editor of the journal appreciates the most.
+exp-crit-similar-pl-pl,A,similar-pl-pl,CI-29-sim-pl-pl,29,similar,pl,pl,ungram,It's the artist who the editor of the journals appreciate the most.
+exp-crit-similar-pl-sg,B,similar-pl-sg,CI-29-sim-pl-sg,29,similar,pl,sg,gram,It's the artist who the editor of the journals appreciates the most.
+exp-crit-similar-sg-pl,C,similar-sg-pl,CI-29-sim-sg-pl,29,similar,sg,pl,ungram,It's the artist who the editor of the journal appreciate the most.
+exp-crit-similar-sg-sg,D,similar-sg-sg,CI-29-sim-sg-sg,29,similar,sg,sg,gram,It's the artist who the editor of the journal appreciates the most.
+exp-crit-dissimilar-pl-pl,F,dissimilar-pl-pl,CI-30-dis-pl-pl,30,dissimilar,pl,pl,ungram,It's Andrew who the kid with the stickers admire passionately.
+exp-crit-dissimilar-pl-sg,G,dissimilar-pl-sg,CI-30-dis-pl-sg,30,dissimilar,pl,sg,gram,It's Andrew who the kid with the stickers admires passionately.
+exp-crit-dissimilar-sg-pl,H,dissimilar-sg-pl,CI-30-dis-sg-pl,30,dissimilar,sg,pl,ungram,It's Andrew who the kid with the sticker admire passionately.
+exp-crit-dissimilar-sg-sg,A,dissimilar-sg-sg,CI-30-dis-sg-sg,30,dissimilar,sg,sg,gram,It's Andrew who the kid with the sticker admires passionately.
+exp-crit-similar-pl-pl,B,similar-pl-pl,CI-30-sim-pl-pl,30,similar,pl,pl,ungram,It's the skateboarder who the kid with the stickers admire passionately.
+exp-crit-similar-pl-sg,C,similar-pl-sg,CI-30-sim-pl-sg,30,similar,pl,sg,gram,It's the skateboarder who the kid with the stickers admires passionately.
+exp-crit-similar-sg-pl,D,similar-sg-pl,CI-30-sim-sg-pl,30,similar,sg,pl,ungram,It's the skateboarder who the kid with the sticker admire passionately.
+exp-crit-similar-sg-sg,E,similar-sg-sg,CI-30-sim-sg-sg,30,similar,sg,sg,gram,It's the skateboarder who the kid with the sticker admires passionately.
+exp-crit-dissimilar-pl-pl,G,dissimilar-pl-pl,CI-31-dis-pl-pl,31,dissimilar,pl,pl,ungram,It's Jessica who the rancher from the prairies like the most.
+exp-crit-dissimilar-pl-sg,H,dissimilar-pl-sg,CI-31-dis-pl-sg,31,dissimilar,pl,sg,gram,It's Jessica who the rancher from the prairies likes the most.
+exp-crit-dissimilar-sg-pl,A,dissimilar-sg-pl,CI-31-dis-sg-pl,31,dissimilar,sg,pl,ungram,It's Jessica who the rancher from the prairie like the most.
+exp-crit-dissimilar-sg-sg,B,dissimilar-sg-sg,CI-31-dis-sg-sg,31,dissimilar,sg,sg,gram,It's Jessica who the rancher from the prairie likes the most.
+exp-crit-similar-pl-pl,C,similar-pl-pl,CI-31-sim-pl-pl,31,similar,pl,pl,ungram,It's the auctioneer who the rancher from the prairies like the most.
+exp-crit-similar-pl-sg,D,similar-pl-sg,CI-31-sim-pl-sg,31,similar,pl,sg,gram,It's the auctioneer who the rancher from the prairies likes the most.
+exp-crit-similar-sg-pl,E,similar-sg-pl,CI-31-sim-sg-pl,31,similar,sg,pl,ungram,It's the auctioneer who the rancher from the prairie like the most.
+exp-crit-similar-sg-sg,F,similar-sg-sg,CI-31-sim-sg-sg,31,similar,sg,sg,gram,It's the auctioneer who the rancher from the prairie likes the most.
+exp-crit-dissimilar-pl-pl,H,dissimilar-pl-pl,CI-32-dis-pl-pl,32,dissimilar,pl,pl,ungram,It's Gregory who the boss of the departments give the most work.
+exp-crit-dissimilar-pl-sg,A,dissimilar-pl-sg,CI-32-dis-pl-sg,32,dissimilar,pl,sg,gram,It's Gregory who the boss of the departments gives the most work.
+exp-crit-dissimilar-sg-pl,B,dissimilar-sg-pl,CI-32-dis-sg-pl,32,dissimilar,sg,pl,ungram,It's Gregory who the boss of the department give the most work.
+exp-crit-dissimilar-sg-sg,C,dissimilar-sg-sg,CI-32-dis-sg-sg,32,dissimilar,sg,sg,gram,It's Gregory who the boss of the department gives the most work.
+exp-crit-similar-pl-pl,D,similar-pl-pl,CI-32-sim-pl-pl,32,similar,pl,pl,ungram,It's the engineer who the boss of the departments give the most work.
+exp-crit-similar-pl-sg,E,similar-pl-sg,CI-32-sim-pl-sg,32,similar,pl,sg,gram,It's the engineer who the boss of the departments gives the most work.
+exp-crit-similar-sg-pl,F,similar-sg-pl,CI-32-sim-sg-pl,32,similar,sg,pl,ungram,It's the engineer who the boss of the department give the most work.
+exp-crit-similar-sg-sg,G,similar-sg-sg,CI-32-sim-sg-sg,32,similar,sg,sg,gram,It's the engineer who the boss of the department gives the most work.
+exp-crit-dissimilar-pl-pl,A,dissimilar-pl-pl,CI-33-dis-pl-pl,33,dissimilar,pl,pl,ungram,It's Kate who the gourmet with the blogs visit regularly.
+exp-crit-dissimilar-pl-sg,B,dissimilar-pl-sg,CI-33-dis-pl-sg,33,dissimilar,pl,sg,gram,It's Kate who the gourmet with the blogs visits regularly.
+exp-crit-dissimilar-sg-pl,C,dissimilar-sg-pl,CI-33-dis-sg-pl,33,dissimilar,sg,pl,ungram,It's Kate who the gourmet with the blog visit regularly.
+exp-crit-dissimilar-sg-sg,D,dissimilar-sg-sg,CI-33-dis-sg-sg,33,dissimilar,sg,sg,gram,It's Kate who the gourmet with the blog visits regularly.
+exp-crit-similar-pl-pl,E,similar-pl-pl,CI-33-sim-pl-pl,33,similar,pl,pl,ungram,It's the optometrist who the gourmet with the blogs visit regularly.
+exp-crit-similar-pl-sg,F,similar-pl-sg,CI-33-sim-pl-sg,33,similar,pl,sg,gram,It's the optometrist who the gourmet with the blogs visits regularly.
+exp-crit-similar-sg-pl,G,similar-sg-pl,CI-33-sim-sg-pl,33,similar,sg,pl,ungram,It's the optometrist who the gourmet with the blog visit regularly.
+exp-crit-similar-sg-sg,H,similar-sg-sg,CI-33-sim-sg-sg,33,similar,sg,sg,gram,It's the optometrist who the gourmet with the blog visits regularly.
+exp-crit-dissimilar-pl-pl,B,dissimilar-pl-pl,CI-34-dis-pl-pl,34,dissimilar,pl,pl,ungram,It's Henry who the recruiter for the programs watch from the bleachers every weekend.
+exp-crit-dissimilar-pl-sg,C,dissimilar-pl-sg,CI-34-dis-pl-sg,34,dissimilar,pl,sg,gram,It's Henry who the recruiter for the programs watches from the bleachers every weekend.
+exp-crit-dissimilar-sg-pl,D,dissimilar-sg-pl,CI-34-dis-sg-pl,34,dissimilar,sg,pl,ungram,It's Henry who the recruiter for the program watch from the bleachers every weekend.
+exp-crit-dissimilar-sg-sg,E,dissimilar-sg-sg,CI-34-dis-sg-sg,34,dissimilar,sg,sg,gram,It's Henry who the recruiter for the program watches from the bleachers every weekend.
+exp-crit-similar-pl-pl,F,similar-pl-pl,CI-34-sim-pl-pl,34,similar,pl,pl,ungram,It's the quarterback who the recruiter for the programs watch from the bleachers every weekend.
+exp-crit-similar-pl-sg,G,similar-pl-sg,CI-34-sim-pl-sg,34,similar,pl,sg,gram,It's the quarterback who the recruiter for the programs watches from the bleachers every weekend.
+exp-crit-similar-sg-pl,H,similar-sg-pl,CI-34-sim-sg-pl,34,similar,sg,pl,ungram,It's the quarterback who the recruiter for the program watch from the bleachers every weekend.
+exp-crit-similar-sg-sg,A,similar-sg-sg,CI-34-sim-sg-sg,34,similar,sg,sg,gram,It's the quarterback who the recruiter for the program watches from the bleachers every weekend.
+exp-crit-dissimilar-pl-pl,C,dissimilar-pl-pl,CI-35-dis-pl-pl,35,dissimilar,pl,pl,ungram,It's Linda who the host of the galas recommend to friends.
+exp-crit-dissimilar-pl-sg,D,dissimilar-pl-sg,CI-35-dis-pl-sg,35,dissimilar,pl,sg,gram,It's Linda who the host of the galas recommends to friends.
+exp-crit-dissimilar-sg-pl,E,dissimilar-sg-pl,CI-35-dis-sg-pl,35,dissimilar,sg,pl,ungram,It's Linda who the host of the gala recommend to friends.
+exp-crit-dissimilar-sg-sg,F,dissimilar-sg-sg,CI-35-dis-sg-sg,35,dissimilar,sg,sg,gram,It's Linda who the host of the gala recommends to friends.
+exp-crit-similar-pl-pl,G,similar-pl-pl,CI-35-sim-pl-pl,35,similar,pl,pl,ungram,It's the caterer who the host of the galas recommend to friends.
+exp-crit-similar-pl-sg,H,similar-pl-sg,CI-35-sim-pl-sg,35,similar,pl,sg,gram,It's the caterer who the host of the galas recommends to friends.
+exp-crit-similar-sg-pl,A,similar-sg-pl,CI-35-sim-sg-pl,35,similar,sg,pl,ungram,It's the caterer who the host of the gala recommend to friends.
+exp-crit-similar-sg-sg,B,similar-sg-sg,CI-35-sim-sg-sg,35,similar,sg,sg,gram,It's the caterer who the host of the gala recommends to friends.
+exp-crit-dissimilar-pl-pl,D,dissimilar-pl-pl,CI-36-dis-pl-pl,36,dissimilar,pl,pl,ungram,It's Jason who the psychologist from the clinics assign to important projects.
+exp-crit-dissimilar-pl-sg,E,dissimilar-pl-sg,CI-36-dis-pl-sg,36,dissimilar,pl,sg,gram,It's Jason who the psychologist from the clinics assigns to important projects.
+exp-crit-dissimilar-sg-pl,F,dissimilar-sg-pl,CI-36-dis-sg-pl,36,dissimilar,sg,pl,ungram,It's Jason who the psychologist from the clinic assign to important projects.
+exp-crit-dissimilar-sg-sg,G,dissimilar-sg-sg,CI-36-dis-sg-sg,36,dissimilar,sg,sg,gram,It's Jason who the psychologist from the clinic assigns to important projects.
+exp-crit-similar-pl-pl,H,similar-pl-pl,CI-36-sim-pl-pl,36,similar,pl,pl,ungram,It's the statistician who the psychologist from the clinics assign to important projects.
+exp-crit-similar-pl-sg,A,similar-pl-sg,CI-36-sim-pl-sg,36,similar,pl,sg,gram,It's the statistician who the psychologist from the clinics assigns to important projects.
+exp-crit-similar-sg-pl,B,similar-sg-pl,CI-36-sim-sg-pl,36,similar,sg,pl,ungram,It's the statistician who the psychologist from the clinic assign to important projects.
+exp-crit-similar-sg-sg,C,similar-sg-sg,CI-36-sim-sg-sg,36,similar,sg,sg,gram,It's the statistician who the psychologist from the clinic assigns to important projects.
+exp-crit-dissimilar-pl-pl,E,dissimilar-pl-pl,CI-37-dis-pl-pl,37,dissimilar,pl,pl,ungram,It's Maria who the nurse on the floors prefer to work with.
+exp-crit-dissimilar-pl-sg,F,dissimilar-pl-sg,CI-37-dis-pl-sg,37,dissimilar,pl,sg,gram,It's Maria who the nurse on the floors prefers to work with.
+exp-crit-dissimilar-sg-pl,G,dissimilar-sg-pl,CI-37-dis-sg-pl,37,dissimilar,sg,pl,ungram,It's Maria who the nurse on the floor prefer to work with.
+exp-crit-dissimilar-sg-sg,H,dissimilar-sg-sg,CI-37-dis-sg-sg,37,dissimilar,sg,sg,gram,It's Maria who the nurse on the floor prefers to work with.
+exp-crit-similar-pl-pl,A,similar-pl-pl,CI-37-sim-pl-pl,37,similar,pl,pl,ungram,It's the chaplain who the nurse on the floors prefer to work with.
+exp-crit-similar-pl-sg,B,similar-pl-sg,CI-37-sim-pl-sg,37,similar,pl,sg,gram,It's the chaplain who the nurse on the floors prefers to work with.
+exp-crit-similar-sg-pl,C,similar-sg-pl,CI-37-sim-sg-pl,37,similar,sg,pl,ungram,It's the chaplain who the nurse on the floor prefer to work with.
+exp-crit-similar-sg-sg,D,similar-sg-sg,CI-37-sim-sg-sg,37,similar,sg,sg,gram,It's the chaplain who the nurse on the floor prefers to work with.
+exp-crit-dissimilar-pl-pl,F,dissimilar-pl-pl,CI-38-dis-pl-pl,38,dissimilar,pl,pl,ungram,It's Adam who the bully with the tattoos tease during lunch.
+exp-crit-dissimilar-pl-sg,G,dissimilar-pl-sg,CI-38-dis-pl-sg,38,dissimilar,pl,sg,gram,It's Adam who the bully with the tattoos teases during lunch.
+exp-crit-dissimilar-sg-pl,H,dissimilar-sg-pl,CI-38-dis-sg-pl,38,dissimilar,sg,pl,ungram,It's Adam who the bully with the tattoo tease during lunch.
+exp-crit-dissimilar-sg-sg,A,dissimilar-sg-sg,CI-38-dis-sg-sg,38,dissimilar,sg,sg,gram,It's Adam who the bully with the tattoo teases during lunch.
+exp-crit-similar-pl-pl,B,similar-pl-pl,CI-38-sim-pl-pl,38,similar,pl,pl,ungram,It's the student who the bully with the tattoos tease during lunch.
+exp-crit-similar-pl-sg,C,similar-pl-sg,CI-38-sim-pl-sg,38,similar,pl,sg,gram,It's the student who the bully with the tattoos teases during lunch.
+exp-crit-similar-sg-pl,D,similar-sg-pl,CI-38-sim-sg-pl,38,similar,sg,pl,ungram,It's the student who the bully with the tattoo tease during lunch.
+exp-crit-similar-sg-sg,E,similar-sg-sg,CI-38-sim-sg-sg,38,similar,sg,sg,gram,It's the student who the bully with the tattoo teases during lunch.
+exp-crit-dissimilar-pl-pl,G,dissimilar-pl-pl,CI-39-dis-pl-pl,39,dissimilar,pl,pl,ungram,It's Nancy who the scientist with the telescopes discuss in the video.
+exp-crit-dissimilar-pl-sg,H,dissimilar-pl-sg,CI-39-dis-pl-sg,39,dissimilar,pl,sg,gram,It's Nancy who the scientist with the telescopes discusses in the video.
+exp-crit-dissimilar-sg-pl,A,dissimilar-sg-pl,CI-39-dis-sg-pl,39,dissimilar,sg,pl,ungram,It's Nancy who the scientist with the telescope discuss in the video.
+exp-crit-dissimilar-sg-sg,B,dissimilar-sg-sg,CI-39-dis-sg-sg,39,dissimilar,sg,sg,gram,It's Nancy who the scientist with the telescope discusses in the video.
+exp-crit-similar-pl-pl,C,similar-pl-pl,CI-39-sim-pl-pl,39,similar,pl,pl,ungram,It's the philosopher who the scientist with the telescopes discuss in the video.
+exp-crit-similar-pl-sg,D,similar-pl-sg,CI-39-sim-pl-sg,39,similar,pl,sg,gram,It's the philosopher who the scientist with the telescopes discusses in the video.
+exp-crit-similar-sg-pl,E,similar-sg-pl,CI-39-sim-sg-pl,39,similar,sg,pl,ungram,It's the philosopher who the scientist with the telescope discuss in the video.
+exp-crit-similar-sg-sg,F,similar-sg-sg,CI-39-sim-sg-sg,39,similar,sg,sg,gram,It's the philosopher who the scientist with the telescope discusses in the video.
+exp-crit-dissimilar-pl-pl,H,dissimilar-pl-pl,CI-40-dis-pl-pl,40,dissimilar,pl,pl,ungram,It's Nathan who the diplomat with the proposals trust the most.
+exp-crit-dissimilar-pl-sg,A,dissimilar-pl-sg,CI-40-dis-pl-sg,40,dissimilar,pl,sg,gram,It's Nathan who the diplomat with the proposals trusts the most.
+exp-crit-dissimilar-sg-pl,B,dissimilar-sg-pl,CI-40-dis-sg-pl,40,dissimilar,sg,pl,ungram,It's Nathan who the diplomat with the proposal trust the most.
+exp-crit-dissimilar-sg-sg,C,dissimilar-sg-sg,CI-40-dis-sg-sg,40,dissimilar,sg,sg,gram,It's Nathan who the diplomat with the proposal trusts the most.
+exp-crit-similar-pl-pl,D,similar-pl-pl,CI-40-sim-pl-pl,40,similar,pl,pl,ungram,It's the translator who the diplomat with the proposals trust the most.
+exp-crit-similar-pl-sg,E,similar-pl-sg,CI-40-sim-pl-sg,40,similar,pl,sg,gram,It's the translator who the diplomat with the proposals trusts the most.
+exp-crit-similar-sg-pl,F,similar-sg-pl,CI-40-sim-sg-pl,40,similar,sg,pl,ungram,It's the translator who the diplomat with the proposal trust the most.
+exp-crit-similar-sg-sg,G,similar-sg-sg,CI-40-sim-sg-sg,40,similar,sg,sg,gram,It's the translator who the diplomat with the proposal trusts the most.
+exp-crit-dissimilar-pl-pl,A,dissimilar-pl-pl,CI-41-dis-pl-pl,41,dissimilar,pl,pl,ungram,It's Olivia who the voter with the petitions listen to patiently at all the rallies.
+exp-crit-dissimilar-pl-sg,B,dissimilar-pl-sg,CI-41-dis-pl-sg,41,dissimilar,pl,sg,gram,It's Olivia who the voter with the petitions listens to patiently at all the rallies.
+exp-crit-dissimilar-sg-pl,C,dissimilar-sg-pl,CI-41-dis-sg-pl,41,dissimilar,sg,pl,ungram,It's Olivia who the voter with the petition listen to patiently at all the rallies.
+exp-crit-dissimilar-sg-sg,D,dissimilar-sg-sg,CI-41-dis-sg-sg,41,dissimilar,sg,sg,gram,It's Olivia who the voter with the petition listens to patiently at all the rallies.
+exp-crit-similar-pl-pl,E,similar-pl-pl,CI-41-sim-pl-pl,41,similar,pl,pl,ungram,It's the senator who the voter with the petitions listen to patiently at all the rallies.
+exp-crit-similar-pl-sg,F,similar-pl-sg,CI-41-sim-pl-sg,41,similar,pl,sg,gram,It's the senator who the voter with the petitions listens to patiently at all the rallies.
+exp-crit-similar-sg-pl,G,similar-sg-pl,CI-41-sim-sg-pl,41,similar,sg,pl,ungram,It's the senator who the voter with the petition listen to patiently at all the rallies.
+exp-crit-similar-sg-sg,H,similar-sg-sg,CI-41-sim-sg-sg,41,similar,sg,sg,gram,It's the senator who the voter with the petition listens to patiently at all the rallies.
+exp-crit-dissimilar-pl-pl,B,dissimilar-pl-pl,CI-42-dis-pl-pl,42,dissimilar,pl,pl,ungram,It's Richard who the criminal with the aliases fear the most.
+exp-crit-dissimilar-pl-sg,C,dissimilar-pl-sg,CI-42-dis-pl-sg,42,dissimilar,pl,sg,gram,It's Richard who the criminal with the aliases fears the most.
+exp-crit-dissimilar-sg-pl,D,dissimilar-sg-pl,CI-42-dis-sg-pl,42,dissimilar,sg,pl,ungram,It's Richard who the criminal with the alias fear the most.
+exp-crit-dissimilar-sg-sg,E,dissimilar-sg-sg,CI-42-dis-sg-sg,42,dissimilar,sg,sg,gram,It's Richard who the criminal with the alias fears the most.
+exp-crit-similar-pl-pl,F,similar-pl-pl,CI-42-sim-pl-pl,42,similar,pl,pl,ungram,It's the judge who the criminal with the aliases fear the most.
+exp-crit-similar-pl-sg,G,similar-pl-sg,CI-42-sim-pl-sg,42,similar,pl,sg,gram,It's the judge who the criminal with the aliases fears the most.
+exp-crit-similar-sg-pl,H,similar-sg-pl,CI-42-sim-sg-pl,42,similar,sg,pl,ungram,It's the judge who the criminal with the alias fear the most.
+exp-crit-similar-sg-sg,A,similar-sg-sg,CI-42-sim-sg-sg,42,similar,sg,sg,gram,It's the judge who the criminal with the alias fears the most.
+exp-crit-dissimilar-pl-pl,C,dissimilar-pl-pl,CI-43-dis-pl-pl,43,dissimilar,pl,pl,ungram,It's Susan who the patron with the coupons gossip with after the appointment.
+exp-crit-dissimilar-pl-sg,D,dissimilar-pl-sg,CI-43-dis-pl-sg,43,dissimilar,pl,sg,gram,It's Susan who the patron with the coupons gossips with after the appointment.
+exp-crit-dissimilar-sg-pl,E,dissimilar-sg-pl,CI-43-dis-sg-pl,43,dissimilar,sg,pl,ungram,It's Susan who the patron with the coupon gossip with after the appointment.
+exp-crit-dissimilar-sg-sg,F,dissimilar-sg-sg,CI-43-dis-sg-sg,43,dissimilar,sg,sg,gram,It's Susan who the patron with the coupon gossips with after the appointment.
+exp-crit-similar-pl-pl,G,similar-pl-pl,CI-43-sim-pl-pl,43,similar,pl,pl,ungram,It's the hairdresser who the patron with the coupons gossip with after the appointment.
+exp-crit-similar-pl-sg,H,similar-pl-sg,CI-43-sim-pl-sg,43,similar,pl,sg,gram,It's the hairdresser who the patron with the coupons gossips with after the appointment.
+exp-crit-similar-sg-pl,A,similar-sg-pl,CI-43-sim-sg-pl,43,similar,sg,pl,ungram,It's the hairdresser who the patron with the coupon gossip with after the appointment.
+exp-crit-similar-sg-sg,B,similar-sg-sg,CI-43-sim-sg-sg,43,similar,sg,sg,gram,It's the hairdresser who the patron with the coupon gossips with after the appointment.
+exp-crit-dissimilar-pl-pl,D,dissimilar-pl-pl,CI-44-dis-pl-pl,44,dissimilar,pl,pl,ungram,It's Scott who the fan with the jerseys hold the greatest confidence in.
+exp-crit-dissimilar-pl-sg,E,dissimilar-pl-sg,CI-44-dis-pl-sg,44,dissimilar,pl,sg,gram,It's Scott who the fan with the jerseys holds the greatest confidence in.
+exp-crit-dissimilar-sg-pl,F,dissimilar-sg-pl,CI-44-dis-sg-pl,44,dissimilar,sg,pl,ungram,It's Scott who the fan with the jersey hold the greatest confidence in.
+exp-crit-dissimilar-sg-sg,G,dissimilar-sg-sg,CI-44-dis-sg-sg,44,dissimilar,sg,sg,gram,It's Scott who the fan with the jersey holds the greatest confidence in.
+exp-crit-similar-pl-pl,H,similar-pl-pl,CI-44-sim-pl-pl,44,similar,pl,pl,ungram,It's the goalie who the fan with the jerseys hold the greatest confidence in.
+exp-crit-similar-pl-sg,A,similar-pl-sg,CI-44-sim-pl-sg,44,similar,pl,sg,gram,It's the goalie who the fan with the jerseys holds the greatest confidence in.
+exp-crit-similar-sg-pl,B,similar-sg-pl,CI-44-sim-sg-pl,44,similar,sg,pl,ungram,It's the goalie who the fan with the jersey hold the greatest confidence in.
+exp-crit-similar-sg-sg,C,similar-sg-sg,CI-44-sim-sg-sg,44,similar,sg,sg,gram,It's the goalie who the fan with the jersey holds the greatest confidence in.
+exp-crit-dissimilar-pl-pl,E,dissimilar-pl-pl,CI-45-dis-pl-pl,45,dissimilar,pl,pl,ungram,It's Diana who the villager with the gardens respect the most.
+exp-crit-dissimilar-pl-sg,F,dissimilar-pl-sg,CI-45-dis-pl-sg,45,dissimilar,pl,sg,gram,It's Diana who the villager with the gardens respects the most.
+exp-crit-dissimilar-sg-pl,G,dissimilar-sg-pl,CI-45-dis-sg-pl,45,dissimilar,sg,pl,ungram,It's Diana who the villager with the garden respect the most.
+exp-crit-dissimilar-sg-sg,H,dissimilar-sg-sg,CI-45-dis-sg-sg,45,dissimilar,sg,sg,gram,It's Diana who the villager with the garden respects the most.
+exp-crit-similar-pl-pl,A,similar-pl-pl,CI-45-sim-pl-pl,45,similar,pl,pl,ungram,It's the anthropologist who the villager with the gardens respect the most.
+exp-crit-similar-pl-sg,B,similar-pl-sg,CI-45-sim-pl-sg,45,similar,pl,sg,gram,It's the anthropologist who the villager with the gardens respects the most.
+exp-crit-similar-sg-pl,C,similar-sg-pl,CI-45-sim-sg-pl,45,similar,sg,pl,ungram,It's the anthropologist who the villager with the garden respect the most.
+exp-crit-similar-sg-sg,D,similar-sg-sg,CI-45-sim-sg-sg,45,similar,sg,sg,gram,It's the anthropologist who the villager with the garden respects the most.
+exp-crit-dissimilar-pl-pl,F,dissimilar-pl-pl,CI-46-dis-pl-pl,46,dissimilar,pl,pl,ungram,It's William who the millionaire with the yachts pursue so relentlessly.
+exp-crit-dissimilar-pl-sg,G,dissimilar-pl-sg,CI-46-dis-pl-sg,46,dissimilar,pl,sg,gram,It's William who the millionaire with the yachts pursues so relentlessly.
+exp-crit-dissimilar-sg-pl,H,dissimilar-sg-pl,CI-46-dis-sg-pl,46,dissimilar,sg,pl,ungram,It's William who the millionaire with the yacht pursue so relentlessly.
+exp-crit-dissimilar-sg-sg,A,dissimilar-sg-sg,CI-46-dis-sg-sg,46,dissimilar,sg,sg,gram,It's William who the millionaire with the yacht pursues so relentlessly.
+exp-crit-similar-pl-pl,B,similar-pl-pl,CI-46-sim-pl-pl,46,similar,pl,pl,ungram,It's the heiress who the millionaire with the yachts pursue so relentlessly.
+exp-crit-similar-pl-sg,C,similar-pl-sg,CI-46-sim-pl-sg,46,similar,pl,sg,gram,It's the heiress who the millionaire with the yachts pursues so relentlessly.
+exp-crit-similar-sg-pl,D,similar-sg-pl,CI-46-sim-sg-pl,46,similar,sg,pl,ungram,It's the heiress who the millionaire with the yacht pursue so relentlessly.
+exp-crit-similar-sg-sg,E,similar-sg-sg,CI-46-sim-sg-sg,46,similar,sg,sg,gram,It's the heiress who the millionaire with the yacht pursues so relentlessly.
+exp-crit-dissimilar-pl-pl,G,dissimilar-pl-pl,CI-47-dis-pl-pl,47,dissimilar,pl,pl,ungram,It's Rebecca who the manager of the projects oversee at the software firm.
+exp-crit-dissimilar-pl-sg,H,dissimilar-pl-sg,CI-47-dis-pl-sg,47,dissimilar,pl,sg,gram,It's Rebecca who the manager of the projects oversees at the software firm.
+exp-crit-dissimilar-sg-pl,A,dissimilar-sg-pl,CI-47-dis-sg-pl,47,dissimilar,sg,pl,ungram,It's Rebecca who the manager of the project oversee at the software firm.
+exp-crit-dissimilar-sg-sg,B,dissimilar-sg-sg,CI-47-dis-sg-sg,47,dissimilar,sg,sg,gram,It's Rebecca who the manager of the project oversees at the software firm.
+exp-crit-similar-pl-pl,C,similar-pl-pl,CI-47-sim-pl-pl,47,similar,pl,pl,ungram,It's the programmer who the manager of the projects oversee at the software firm.
+exp-crit-similar-pl-sg,D,similar-pl-sg,CI-47-sim-pl-sg,47,similar,pl,sg,gram,It's the programmer who the manager of the projects oversees at the software firm.
+exp-crit-similar-sg-pl,E,similar-sg-pl,CI-47-sim-sg-pl,47,similar,sg,pl,ungram,It's the programmer who the manager of the project oversee at the software firm.
+exp-crit-similar-sg-sg,F,similar-sg-sg,CI-47-sim-sg-sg,47,similar,sg,sg,gram,It's the programmer who the manager of the project oversees at the software firm.
+exp-crit-dissimilar-pl-pl,H,dissimilar-pl-pl,CI-48-dis-pl-pl,48,dissimilar,pl,pl,ungram,It's George who the designer with the boutiques create award show dresses for.
+exp-crit-dissimilar-pl-sg,A,dissimilar-pl-sg,CI-48-dis-pl-sg,48,dissimilar,pl,sg,gram,It's George who the designer with the boutiques creates award show dresses for.
+exp-crit-dissimilar-sg-pl,B,dissimilar-sg-pl,CI-48-dis-sg-pl,48,dissimilar,sg,pl,ungram,It's George who the designer with the boutique create award show dresses for.
+exp-crit-dissimilar-sg-sg,C,dissimilar-sg-sg,CI-48-dis-sg-sg,48,dissimilar,sg,sg,gram,It's George who the designer with the boutique creates award show dresses for.
+exp-crit-similar-pl-pl,D,similar-pl-pl,CI-48-sim-pl-pl,48,similar,pl,pl,ungram,It's the actress who the designer with the boutiques create award show dresses for.
+exp-crit-similar-pl-sg,E,similar-pl-sg,CI-48-sim-pl-sg,48,similar,pl,sg,gram,It's the actress who the designer with the boutiques creates award show dresses for.
+exp-crit-similar-sg-pl,F,similar-sg-pl,CI-48-sim-sg-pl,48,similar,sg,pl,ungram,It's the actress who the designer with the boutique create award show dresses for.
+exp-crit-similar-sg-sg,G,similar-sg-sg,CI-48-sim-sg-sg,48,similar,sg,sg,gram,It's the actress who the designer with the boutique creates award show dresses for.
+exp-crit-dissimilar-pl-pl,A,dissimilar-pl-pl,CI-49-dis-pl-pl,49,dissimilar,pl,pl,ungram,It's Jennifer who the detective on the cases investigate for fraud.
+exp-crit-dissimilar-pl-sg,B,dissimilar-pl-sg,CI-49-dis-pl-sg,49,dissimilar,pl,sg,gram,It's Jennifer who the detective on the cases investigates for fraud.
+exp-crit-dissimilar-sg-pl,C,dissimilar-sg-pl,CI-49-dis-sg-pl,49,dissimilar,sg,pl,ungram,It's Jennifer who the detective on the case investigate for fraud.
+exp-crit-dissimilar-sg-sg,D,dissimilar-sg-sg,CI-49-dis-sg-sg,49,dissimilar,sg,sg,gram,It's Jennifer who the detective on the case investigates for fraud.
+exp-crit-similar-pl-pl,E,similar-pl-pl,CI-49-sim-pl-pl,49,similar,pl,pl,ungram,It's the pharmacist who the detective on the cases investigate for fraud.
+exp-crit-similar-pl-sg,F,similar-pl-sg,CI-49-sim-pl-sg,49,similar,pl,sg,gram,It's the pharmacist who the detective on the cases investigates for fraud.
+exp-crit-similar-sg-pl,G,similar-sg-pl,CI-49-sim-sg-pl,49,similar,sg,pl,ungram,It's the pharmacist who the detective on the case investigate for fraud.
+exp-crit-similar-sg-sg,H,similar-sg-sg,CI-49-sim-sg-sg,49,similar,sg,sg,gram,It's the pharmacist who the detective on the case investigates for fraud.
+exp-crit-dissimilar-pl-pl,B,dissimilar-pl-pl,CI-50-dis-pl-pl,50,dissimilar,pl,pl,ungram,It's Joseph who the professor with the labs advise about internships.
+exp-crit-dissimilar-pl-sg,C,dissimilar-pl-sg,CI-50-dis-pl-sg,50,dissimilar,pl,sg,gram,It's Joseph who the professor with the labs advises about internships.
+exp-crit-dissimilar-sg-pl,D,dissimilar-sg-pl,CI-50-dis-sg-pl,50,dissimilar,sg,pl,ungram,It's Joseph who the professor with the lab advise about internships.
+exp-crit-dissimilar-sg-sg,E,dissimilar-sg-sg,CI-50-dis-sg-sg,50,dissimilar,sg,sg,gram,It's Joseph who the professor with the lab advises about internships.
+exp-crit-similar-pl-pl,F,similar-pl-pl,CI-50-sim-pl-pl,50,similar,pl,pl,ungram,It's the sophomore who the professor with the labs advise about internships.
+exp-crit-similar-pl-sg,G,similar-pl-sg,CI-50-sim-pl-sg,50,similar,pl,sg,gram,It's the sophomore who the professor with the labs advises about internships.
+exp-crit-similar-sg-pl,H,similar-sg-pl,CI-50-sim-sg-pl,50,similar,sg,pl,ungram,It's the sophomore who the professor with the lab advise about internships.
+exp-crit-similar-sg-sg,A,similar-sg-sg,CI-50-sim-sg-sg,50,similar,sg,sg,gram,It's the sophomore who the professor with the lab advises about internships.
+exp-crit-dissimilar-pl-pl,C,dissimilar-pl-pl,CI-51-dis-pl-pl,51,dissimilar,pl,pl,ungram,It's Michelle who the agent for the franchises represent during negotiations.
+exp-crit-dissimilar-pl-sg,D,dissimilar-pl-sg,CI-51-dis-pl-sg,51,dissimilar,pl,sg,gram,It's Michelle who the agent for the franchises represents during negotiations.
+exp-crit-dissimilar-sg-pl,E,dissimilar-sg-pl,CI-51-dis-sg-pl,51,dissimilar,sg,pl,ungram,It's Michelle who the agent for the franchise represent during negotiations.
+exp-crit-dissimilar-sg-sg,F,dissimilar-sg-sg,CI-51-dis-sg-sg,51,dissimilar,sg,sg,gram,It's Michelle who the agent for the franchise represents during negotiations.
+exp-crit-similar-pl-pl,G,similar-pl-pl,CI-51-sim-pl-pl,51,similar,pl,pl,ungram,It's the screenwriter who the agent for the franchises represent during negotiations.
+exp-crit-similar-pl-sg,H,similar-pl-sg,CI-51-sim-pl-sg,51,similar,pl,sg,gram,It's the screenwriter who the agent for the franchises represents during negotiations.
+exp-crit-similar-sg-pl,A,similar-sg-pl,CI-51-sim-sg-pl,51,similar,sg,pl,ungram,It's the screenwriter who the agent for the franchise represent during negotiations.
+exp-crit-similar-sg-sg,B,similar-sg-sg,CI-51-sim-sg-sg,51,similar,sg,sg,gram,It's the screenwriter who the agent for the franchise represents during negotiations.
+exp-crit-dissimilar-pl-pl,D,dissimilar-pl-pl,CI-52-dis-pl-pl,52,dissimilar,pl,pl,ungram,It's Charles who the spokesperson for the ministries avoid at press conferences.
+exp-crit-dissimilar-pl-sg,E,dissimilar-pl-sg,CI-52-dis-pl-sg,52,dissimilar,pl,sg,gram,It's Charles who the spokesperson for the ministries avoids at press conferences.
+exp-crit-dissimilar-sg-pl,F,dissimilar-sg-pl,CI-52-dis-sg-pl,52,dissimilar,sg,pl,ungram,It's Charles who the spokesperson for the ministry avoid at press conferences.
+exp-crit-dissimilar-sg-sg,G,dissimilar-sg-sg,CI-52-dis-sg-sg,52,dissimilar,sg,sg,gram,It's Charles who the spokesperson for the ministry avoids at press conferences.
+exp-crit-similar-pl-pl,H,similar-pl-pl,CI-52-sim-pl-pl,52,similar,pl,pl,ungram,It's the lobbyist who the spokesperson for the ministries avoid at press conferences.
+exp-crit-similar-pl-sg,A,similar-pl-sg,CI-52-sim-pl-sg,52,similar,pl,sg,gram,It's the lobbyist who the spokesperson for the ministries avoids at press conferences.
+exp-crit-similar-sg-pl,B,similar-sg-pl,CI-52-sim-sg-pl,52,similar,sg,pl,ungram,It's the lobbyist who the spokesperson for the ministry avoid at press conferences.
+exp-crit-similar-sg-sg,C,similar-sg-sg,CI-52-sim-sg-sg,52,similar,sg,sg,gram,It's the lobbyist who the spokesperson for the ministry avoids at press conferences.
+exp-crit-dissimilar-pl-pl,E,dissimilar-pl-pl,CI-53-dis-pl-pl,53,dissimilar,pl,pl,ungram,It's Nicole who the stylist from the salons fuss over before the photo shoot.
+exp-crit-dissimilar-pl-sg,F,dissimilar-pl-sg,CI-53-dis-pl-sg,53,dissimilar,pl,sg,gram,It's Nicole who the stylist from the salons fusses over before the photo shoot.
+exp-crit-dissimilar-sg-pl,G,dissimilar-sg-pl,CI-53-dis-sg-pl,53,dissimilar,sg,pl,ungram,It's Nicole who the stylist from the salon fuss over before the photo shoot.
+exp-crit-dissimilar-sg-sg,H,dissimilar-sg-sg,CI-53-dis-sg-sg,53,dissimilar,sg,sg,gram,It's Nicole who the stylist from the salon fusses over before the photo shoot.
+exp-crit-similar-pl-pl,A,similar-pl-pl,CI-53-sim-pl-pl,53,similar,pl,pl,ungram,It's the model who the stylist from the salons fuss over before the photo shoot.
+exp-crit-similar-pl-sg,B,similar-pl-sg,CI-53-sim-pl-sg,53,similar,pl,sg,gram,It's the model who the stylist from the salons fusses over before the photo shoot.
+exp-crit-similar-sg-pl,C,similar-sg-pl,CI-53-sim-sg-pl,53,similar,sg,pl,ungram,It's the model who the stylist from the salon fuss over before the photo shoot.
+exp-crit-similar-sg-sg,D,similar-sg-sg,CI-53-sim-sg-sg,53,similar,sg,sg,gram,It's the model who the stylist from the salon fusses over before the photo shoot.
+exp-crit-dissimilar-pl-pl,F,dissimilar-pl-pl,CI-54-dis-pl-pl,54,dissimilar,pl,pl,ungram,It's Anthony who the porter with the backpacks accompany into the mountains.
+exp-crit-dissimilar-pl-sg,G,dissimilar-pl-sg,CI-54-dis-pl-sg,54,dissimilar,pl,sg,gram,It's Anthony who the porter with the backpacks accompanies into the mountains.
+exp-crit-dissimilar-sg-pl,H,dissimilar-sg-pl,CI-54-dis-sg-pl,54,dissimilar,sg,pl,ungram,It's Anthony who the porter with the backpack accompany into the mountains.
+exp-crit-dissimilar-sg-sg,A,dissimilar-sg-sg,CI-54-dis-sg-sg,54,dissimilar,sg,sg,gram,It's Anthony who the porter with the backpack accompanies into the mountains.
+exp-crit-similar-pl-pl,B,similar-pl-pl,CI-54-sim-pl-pl,54,similar,pl,pl,ungram,It's the botanist who the porter with the backpacks accompany into the mountains.
+exp-crit-similar-pl-sg,C,similar-pl-sg,CI-54-sim-pl-sg,54,similar,pl,sg,gram,It's the botanist who the porter with the backpacks accompanies into the mountains.
+exp-crit-similar-sg-pl,D,similar-sg-pl,CI-54-sim-sg-pl,54,similar,sg,pl,ungram,It's the botanist who the porter with the backpack accompany into the mountains.
+exp-crit-similar-sg-sg,E,similar-sg-sg,CI-54-sim-sg-sg,54,similar,sg,sg,gram,It's the botanist who the porter with the backpack accompanies into the mountains.
+exp-crit-dissimilar-pl-pl,G,dissimilar-pl-pl,CI-55-dis-pl-pl,55,dissimilar,pl,pl,ungram,It's Heather who the shopkeeper near the arcades scold for loitering.
+exp-crit-dissimilar-pl-sg,H,dissimilar-pl-sg,CI-55-dis-pl-sg,55,dissimilar,pl,sg,gram,It's Heather who the shopkeeper near the arcades scolds for loitering.
+exp-crit-dissimilar-sg-pl,A,dissimilar-sg-pl,CI-55-dis-sg-pl,55,dissimilar,sg,pl,ungram,It's Heather who the shopkeeper near the arcade scold for loitering.
+exp-crit-dissimilar-sg-sg,B,dissimilar-sg-sg,CI-55-dis-sg-sg,55,dissimilar,sg,sg,gram,It's Heather who the shopkeeper near the arcade scolds for loitering.
+exp-crit-similar-pl-pl,C,similar-pl-pl,CI-55-sim-pl-pl,55,similar,pl,pl,ungram,It's the panhandler who the shopkeeper near the arcades scold for loitering.
+exp-crit-similar-pl-sg,D,similar-pl-sg,CI-55-sim-pl-sg,55,similar,pl,sg,gram,It's the panhandler who the shopkeeper near the arcades scolds for loitering.
+exp-crit-similar-sg-pl,E,similar-sg-pl,CI-55-sim-sg-pl,55,similar,sg,pl,ungram,It's the panhandler who the shopkeeper near the arcade scold for loitering.
+exp-crit-similar-sg-sg,F,similar-sg-sg,CI-55-sim-sg-sg,55,similar,sg,sg,gram,It's the panhandler who the shopkeeper near the arcade scolds for loitering.
+exp-crit-dissimilar-pl-pl,H,dissimilar-pl-pl,CI-56-dis-pl-pl,56,dissimilar,pl,pl,ungram,It's Timothy who the strategist for the networks commend after each quarter.
+exp-crit-dissimilar-pl-sg,A,dissimilar-pl-sg,CI-56-dis-pl-sg,56,dissimilar,pl,sg,gram,It's Timothy who the strategist for the networks commends after each quarter.
+exp-crit-dissimilar-sg-pl,B,dissimilar-sg-pl,CI-56-dis-sg-pl,56,dissimilar,sg,pl,ungram,It's Timothy who the strategist for the network commend after each quarter.
+exp-crit-dissimilar-sg-sg,C,dissimilar-sg-sg,CI-56-dis-sg-sg,56,dissimilar,sg,sg,gram,It's Timothy who the strategist for the network commends after each quarter.
+exp-crit-similar-pl-pl,D,similar-pl-pl,CI-56-sim-pl-pl,56,similar,pl,pl,ungram,It's the bookkeeper who the strategist for the networks commend after each quarter.
+exp-crit-similar-pl-sg,E,similar-pl-sg,CI-56-sim-pl-sg,56,similar,pl,sg,gram,It's the bookkeeper who the strategist for the networks commends after each quarter.
+exp-crit-similar-sg-pl,F,similar-sg-pl,CI-56-sim-sg-pl,56,similar,sg,pl,ungram,It's the bookkeeper who the strategist for the network commend after each quarter.
+exp-crit-similar-sg-sg,G,similar-sg-sg,CI-56-sim-sg-sg,56,similar,sg,sg,gram,It's the bookkeeper who the strategist for the network commends after each quarter.
+exp-crit-dissimilar-pl-pl,A,dissimilar-pl-pl,CI-57-dis-pl-pl,57,dissimilar,pl,pl,ungram,It's Amanda who the investor behind the restaurants pester about the budget.
+exp-crit-dissimilar-pl-sg,B,dissimilar-pl-sg,CI-57-dis-pl-sg,57,dissimilar,pl,sg,gram,It's Amanda who the investor behind the restaurants pesters about the budget.
+exp-crit-dissimilar-sg-pl,C,dissimilar-sg-pl,CI-57-dis-sg-pl,57,dissimilar,sg,pl,ungram,It's Amanda who the investor behind the restaurant pester about the budget.
+exp-crit-dissimilar-sg-sg,D,dissimilar-sg-sg,CI-57-dis-sg-sg,57,dissimilar,sg,sg,gram,It's Amanda who the investor behind the restaurant pesters about the budget.
+exp-crit-similar-pl-pl,E,similar-pl-pl,CI-57-sim-pl-pl,57,similar,pl,pl,ungram,It's the decorator who the investor behind the restaurants pester about the budget.
+exp-crit-similar-pl-sg,F,similar-pl-sg,CI-57-sim-pl-sg,57,similar,pl,sg,gram,It's the decorator who the investor behind the restaurants pesters about the budget.
+exp-crit-similar-sg-pl,G,similar-sg-pl,CI-57-sim-sg-pl,57,similar,sg,pl,ungram,It's the decorator who the investor behind the restaurant pester about the budget.
+exp-crit-similar-sg-sg,H,similar-sg-sg,CI-57-sim-sg-sg,57,similar,sg,sg,gram,It's the decorator who the investor behind the restaurant pesters about the budget.
+exp-crit-dissimilar-pl-pl,B,dissimilar-pl-pl,CI-58-dis-pl-pl,58,dissimilar,pl,pl,ungram,It's Ryan who the protester with the signs interrupt at the hearing.
+exp-crit-dissimilar-pl-sg,C,dissimilar-pl-sg,CI-58-dis-pl-sg,58,dissimilar,pl,sg,gram,It's Ryan who the protester with the signs interrupts at the hearing.
+exp-crit-dissimilar-sg-pl,D,dissimilar-sg-pl,CI-58-dis-sg-pl,58,dissimilar,sg,pl,ungram,It's Ryan who the protester with the sign interrupt at the hearing.
+exp-crit-dissimilar-sg-sg,E,dissimilar-sg-sg,CI-58-dis-sg-sg,58,dissimilar,sg,sg,gram,It's Ryan who the protester with the sign interrupts at the hearing.
+exp-crit-similar-pl-pl,F,similar-pl-pl,CI-58-sim-pl-pl,58,similar,pl,pl,ungram,It's the commissioner who the protester with the signs interrupt at the hearing.
+exp-crit-similar-pl-sg,G,similar-pl-sg,CI-58-sim-pl-sg,58,similar,pl,sg,gram,It's the commissioner who the protester with the signs interrupts at the hearing.
+exp-crit-similar-sg-pl,H,similar-sg-pl,CI-58-sim-sg-pl,58,similar,sg,pl,ungram,It's the commissioner who the protester with the sign interrupt at the hearing.
+exp-crit-similar-sg-sg,A,similar-sg-sg,CI-58-sim-sg-sg,58,similar,sg,sg,gram,It's the commissioner who the protester with the sign interrupts at the hearing.
+exp-crit-dissimilar-pl-pl,C,dissimilar-pl-pl,CI-59-dis-pl-pl,59,dissimilar,pl,pl,ungram,It's Stephanie who the clown by the booths amuse with balloon animals.
+exp-crit-dissimilar-pl-sg,D,dissimilar-pl-sg,CI-59-dis-pl-sg,59,dissimilar,pl,sg,gram,It's Stephanie who the clown by the booths amuses with balloon animals.
+exp-crit-dissimilar-sg-pl,E,dissimilar-sg-pl,CI-59-dis-sg-pl,59,dissimilar,sg,pl,ungram,It's Stephanie who the clown by the booth amuse with balloon animals.
+exp-crit-dissimilar-sg-sg,F,dissimilar-sg-sg,CI-59-dis-sg-sg,59,dissimilar,sg,sg,gram,It's Stephanie who the clown by the booth amuses with balloon animals.
+exp-crit-similar-pl-pl,G,similar-pl-pl,CI-59-sim-pl-pl,59,similar,pl,pl,ungram,It's the kindergartner who the clown by the booths amuse with balloon animals.
+exp-crit-similar-pl-sg,H,similar-pl-sg,CI-59-sim-pl-sg,59,similar,pl,sg,gram,It's the kindergartner who the clown by the booths amuses with balloon animals.
+exp-crit-similar-sg-pl,A,similar-sg-pl,CI-59-sim-sg-pl,59,similar,sg,pl,ungram,It's the kindergartner who the clown by the booth amuse with balloon animals.
+exp-crit-similar-sg-sg,B,similar-sg-sg,CI-59-sim-sg-sg,59,similar,sg,sg,gram,It's the kindergartner who the clown by the booth amuses with balloon animals.
+exp-crit-dissimilar-pl-pl,D,dissimilar-pl-pl,CI-60-dis-pl-pl,60,dissimilar,pl,pl,ungram,It's Benjamin who the barista near the dorms remember by name.
+exp-crit-dissimilar-pl-sg,E,dissimilar-pl-sg,CI-60-dis-pl-sg,60,dissimilar,pl,sg,gram,It's Benjamin who the barista near the dorms remembers by name.
+exp-crit-dissimilar-sg-pl,F,dissimilar-sg-pl,CI-60-dis-sg-pl,60,dissimilar,sg,pl,ungram,It's Benjamin who the barista near the dorm remember by name.
+exp-crit-dissimilar-sg-sg,G,dissimilar-sg-sg,CI-60-dis-sg-sg,60,dissimilar,sg,sg,gram,It's Benjamin who the barista near the dorm remembers by name.
+exp-crit-similar-pl-pl,H,similar-pl-pl,CI-60-sim-pl-pl,60,similar,pl,pl,ungram,It's the courier who the barista near the dorms remember by name.
+exp-crit-similar-pl-sg,A,similar-pl-sg,CI-60-sim-pl-sg,60,similar,pl,sg,gram,It's the courier who the barista near the dorms remembers by name.
+exp-crit-similar-sg-pl,B,similar-sg-pl,CI-60-sim-sg-pl,60,similar,sg,pl,ungram,It's the courier who the barista near the dorm remember by name.
+exp-crit-similar-sg-sg,C,similar-sg-sg,CI-60-sim-sg-sg,60,similar,sg,sg,gram,It's the courier who the barista near the dorm remembers by name.
+exp-crit-dissimilar-pl-pl,E,dissimilar-pl-pl,CI-61-dis-pl-pl,61,dissimilar,pl,pl,ungram,It's Melissa who the CEO of the airlines resent for the leak.
+exp-crit-dissimilar-pl-sg,F,dissimilar-pl-sg,CI-61-dis-pl-sg,61,dissimilar,pl,sg,gram,It's Melissa who the CEO of the airlines resents for the leak.
+exp-crit-dissimilar-sg-pl,G,dissimilar-sg-pl,CI-61-dis-sg-pl,61,dissimilar,sg,pl,ungram,It's Melissa who the CEO of the airline resent for the leak.
+exp-crit-dissimilar-sg-sg,H,dissimilar-sg-sg,CI-61-dis-sg-sg,61,dissimilar,sg,sg,gram,It's Melissa who the CEO of the airline resents for the leak.
+exp-crit-similar-pl-pl,A,similar-pl-pl,CI-61-sim-pl-pl,61,similar,pl,pl,ungram,It's the treasurer who the CEO of the airlines resent for the leak.
+exp-crit-similar-pl-sg,B,similar-pl-sg,CI-61-sim-pl-sg,61,similar,pl,sg,gram,It's the treasurer who the CEO of the airlines resents for the leak.
+exp-crit-similar-sg-pl,C,similar-sg-pl,CI-61-sim-sg-pl,61,similar,sg,pl,ungram,It's the treasurer who the CEO of the airline resent for the leak.
+exp-crit-similar-sg-sg,D,similar-sg-sg,CI-61-sim-sg-sg,61,similar,sg,sg,gram,It's the treasurer who the CEO of the airline resents for the leak.
+exp-crit-dissimilar-pl-pl,F,dissimilar-pl-pl,CI-62-dis-pl-pl,62,dissimilar,pl,pl,ungram,It's Patrick who the instructor for the courses encourage before exams.
+exp-crit-dissimilar-pl-sg,G,dissimilar-pl-sg,CI-62-dis-pl-sg,62,dissimilar,pl,sg,gram,It's Patrick who the instructor for the courses encourages before exams.
+exp-crit-dissimilar-sg-pl,H,dissimilar-sg-pl,CI-62-dis-sg-pl,62,dissimilar,sg,pl,ungram,It's Patrick who the instructor for the course encourage before exams.
+exp-crit-dissimilar-sg-sg,A,dissimilar-sg-sg,CI-62-dis-sg-sg,62,dissimilar,sg,sg,gram,It's Patrick who the instructor for the course encourages before exams.
+exp-crit-similar-pl-pl,B,similar-pl-pl,CI-62-sim-pl-pl,62,similar,pl,pl,ungram,It's the retiree who the instructor for the courses encourage before exams.
+exp-crit-similar-pl-sg,C,similar-pl-sg,CI-62-sim-pl-sg,62,similar,pl,sg,gram,It's the retiree who the instructor for the courses encourages before exams.
+exp-crit-similar-sg-pl,D,similar-sg-pl,CI-62-sim-sg-pl,62,similar,sg,pl,ungram,It's the retiree who the instructor for the course encourage before exams.
+exp-crit-similar-sg-sg,E,similar-sg-sg,CI-62-sim-sg-sg,62,similar,sg,sg,gram,It's the retiree who the instructor for the course encourages before exams.
+exp-crit-dissimilar-pl-pl,G,dissimilar-pl-pl,CI-63-dis-pl-pl,63,dissimilar,pl,pl,ungram,It's Natalie who the historian with the bestsellers cite in footnotes.
+exp-crit-dissimilar-pl-sg,H,dissimilar-pl-sg,CI-63-dis-pl-sg,63,dissimilar,pl,sg,gram,It's Natalie who the historian with the bestsellers cites in footnotes.
+exp-crit-dissimilar-sg-pl,A,dissimilar-sg-pl,CI-63-dis-sg-pl,63,dissimilar,sg,pl,ungram,It's Natalie who the historian with the bestseller cite in footnotes.
+exp-crit-dissimilar-sg-sg,B,dissimilar-sg-sg,CI-63-dis-sg-sg,63,dissimilar,sg,sg,gram,It's Natalie who the historian with the bestseller cites in footnotes.
+exp-crit-similar-pl-pl,C,similar-pl-pl,CI-63-sim-pl-pl,63,similar,pl,pl,ungram,It's the inventor who the historian with the bestsellers cite in footnotes.
+exp-crit-similar-pl-sg,D,similar-pl-sg,CI-63-sim-pl-sg,63,similar,pl,sg,gram,It's the inventor who the historian with the bestsellers cites in footnotes.
+exp-crit-similar-sg-pl,E,similar-sg-pl,CI-63-sim-sg-pl,63,similar,sg,pl,ungram,It's the inventor who the historian with the bestseller cite in footnotes.
+exp-crit-similar-sg-sg,F,similar-sg-sg,CI-63-sim-sg-sg,63,similar,sg,sg,gram,It's the inventor who the historian with the bestseller cites in footnotes.
+exp-crit-dissimilar-pl-pl,H,dissimilar-pl-pl,CI-64-dis-pl-pl,64,dissimilar,pl,pl,ungram,It's Edward who the sergeant with the medals punish for small mistakes.
+exp-crit-dissimilar-pl-sg,A,dissimilar-pl-sg,CI-64-dis-pl-sg,64,dissimilar,pl,sg,gram,It's Edward who the sergeant with the medals punishes for small mistakes.
+exp-crit-dissimilar-sg-pl,B,dissimilar-sg-pl,CI-64-dis-sg-pl,64,dissimilar,sg,pl,ungram,It's Edward who the sergeant with the medal punish for small mistakes.
+exp-crit-dissimilar-sg-sg,C,dissimilar-sg-sg,CI-64-dis-sg-sg,64,dissimilar,sg,sg,gram,It's Edward who the sergeant with the medal punishes for small mistakes.
+exp-crit-similar-pl-pl,D,similar-pl-pl,CI-64-sim-pl-pl,64,similar,pl,pl,ungram,It's the trainee who the sergeant with the medals punish for small mistakes.
+exp-crit-similar-pl-sg,E,similar-pl-sg,CI-64-sim-pl-sg,64,similar,pl,sg,gram,It's the trainee who the sergeant with the medals punishes for small mistakes.
+exp-crit-similar-sg-pl,F,similar-sg-pl,CI-64-sim-sg-pl,64,similar,sg,pl,ungram,It's the trainee who the sergeant with the medal punish for small mistakes.
+exp-crit-similar-sg-sg,G,similar-sg-sg,CI-64-sim-sg-sg,64,similar,sg,sg,gram,It's the trainee who the sergeant with the medal punishes for small mistakes.
